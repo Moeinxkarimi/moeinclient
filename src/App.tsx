@@ -27,7 +27,7 @@ const VALID_ROUTES: PageRoute[] = [
 ];
 
 function parseHashRoute(): PageRoute {
-  const hashRoute = window.location.hash.replace(/^#\\/?/, '').split('/')[0].toLowerCase();
+  const hashRoute = window.location.hash.replace(/^#\/?/, '').split('/')[0].toLowerCase();
   if (VALID_ROUTES.includes(hashRoute as PageRoute)) {
     return hashRoute as PageRoute;
   }
@@ -38,7 +38,7 @@ function parseHashRoute(): PageRoute {
     const redirectedPath = sessionStorage.getItem('moein-gh-pages-path');
     if (redirectedPath !== null) {
       sessionStorage.removeItem('moein-gh-pages-path');
-      const redirectedRoute = redirectedPath.replace(/^\\/+/, '').split('/')[0].toLowerCase();
+      const redirectedRoute = redirectedPath.replace(/^\/+/, '').split('/')[0].toLowerCase();
       if (VALID_ROUTES.includes(redirectedRoute as PageRoute)) {
         return redirectedRoute as PageRoute;
       }
