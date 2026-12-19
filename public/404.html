@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Redirecting…</title>
+    <script>
+      (function () {
+        var segments = window.location.pathname.split('/').filter(Boolean);
+        var project = segments[0] || '';
+        var projectRoot = project ? '/' + project + '/' : '/';
+        var requestedPath = segments.slice(1).join('/');
+
+        try {
+          sessionStorage.setItem('moein-gh-pages-path', requestedPath);
+        } catch (error) {
+          // The app still opens at its home page if storage is unavailable.
+        }
+
+        window.location.replace(projectRoot);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>در حال بازگشت به صفحه اصلی…</p>
+  </body>
+</html>
