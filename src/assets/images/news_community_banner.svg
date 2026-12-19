@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0718"/>
+      <stop offset="50%" stop-color="#28124d"/>
+      <stop offset="100%" stop-color="#0e2a45"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0a0718" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#spot)"/>
+  <!-- Connected Community Network -->
+  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2">
+    <line x1="400" y1="220" x2="210" y2="145"/><line x1="400" y1="220" x2="590" y2="145"/>
+    <line x1="400" y1="220" x2="170" y2="295"/><line x1="400" y1="220" x2="630" y2="295"/>
+    <line x1="400" y1="220" x2="310" y2="335"/><line x1="400" y1="220" x2="490" y2="335"/>
+  </g>
+  <!-- Orbiting Player Cubes -->
+  <rect x="186" y="121" width="48" height="48" rx="8" fill="#1e1b4b" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="566" y="121" width="48" height="48" rx="8" fill="#1e1b4b" stroke="#e879f9" stroke-width="3"/>
+  <rect x="146" y="271" width="48" height="48" rx="8" fill="#1e1b4b" stroke="#a855f7" stroke-width="3"/>
+  <rect x="606" y="271" width="48" height="48" rx="8" fill="#1e1b4b" stroke="#2dd4bf" stroke-width="3"/>
+  <rect x="286" y="311" width="44" height="44" rx="8" fill="#1e1b4b" stroke="#c084fc" stroke-width="2.5"/>
+  <rect x="470" y="311" width="44" height="44" rx="8" fill="#1e1b4b" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- Center Crown Trophy Emblem -->
+  <circle cx="400" cy="220" r="68" fill="#160f33" stroke="#a855f7" stroke-width="4"/>
+  <path d="M362 240 L362 198 L384 214 L400 186 L416 214 L438 198 L438 240 Z" fill="#e879f9"/>
+  <rect x="362" y="246" width="76" height="10" rx="4" fill="#38bdf8"/>
+</svg>

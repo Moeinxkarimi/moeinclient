@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#3b1d6e"/>
+      <stop offset="55%" stop-color="#17102a"/>
+      <stop offset="100%" stop-color="#0b0816"/>
+    </radialGradient>
+    <linearGradient id="crown" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <circle cx="128" cy="128" r="98" fill="none" stroke="#a855f7" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="8 8"/>
+  <!-- Ambient stars -->
+  <rect x="28" y="34" width="6" height="6" fill="#c084fc" opacity="0.7"/>
+  <rect x="214" y="48" width="5" height="5" fill="#38bdf8" opacity="0.8"/>
+  <rect x="38" y="200" width="5" height="5" fill="#38bdf8" opacity="0.5"/>
+  <rect x="206" y="188" width="6" height="6" fill="#e879f9" opacity="0.6"/>
+  <!-- Shoulders -->
+  <rect x="44" y="198" width="168" height="58" rx="4" fill="#1e1536"/>
+  <rect x="56" y="198" width="144" height="58" fill="#281c48"/>
+  <rect x="112" y="198" width="32" height="58" fill="#3a2569"/>
+  <rect x="112" y="198" width="6" height="58" fill="#a855f7"/>
+  <rect x="138" y="198" width="6" height="58" fill="#a855f7"/>
+  <!-- Neck -->
+  <rect x="108" y="182" width="40" height="20" fill="#c69578"/>
+  <!-- Voxel Head Base -->
+  <rect x="64" y="68" width="128" height="120" rx="4" fill="#d9a68a"/>
+  <rect x="156" y="68" width="36" height="120" fill="#c28e72" opacity="0.65"/>
+  <!-- Hair -->
+  <path d="M64 68 h128 v44 h-16 v-16 h-16 v-10 h-64 v10 h-16 v16 h-16 z" fill="#191326"/>
+  <rect x="64" y="68" width="128" height="18" fill="#261b3d"/>
+  <rect x="80" y="86" width="24" height="14" fill="#3a2460"/>
+  <rect x="148" y="86" width="24" height="10" fill="#2b1c48"/>
+  <!-- Purple Glowing Visor Eyes -->
+  <rect x="78" y="122" width="40" height="20" fill="#100a1e"/>
+  <rect x="138" y="122" width="40" height="20" fill="#100a1e"/>
+  <g filter="url(#glow)">
+    <rect x="84" y="128" width="28" height="8" fill="#e879f9"/>
+    <rect x="144" y="128" width="28" height="8" fill="#c084fc"/>
+    <rect x="92" y="128" width="12" height="8" fill="#ffffff"/>
+    <rect x="152" y="128" width="12" height="8" fill="#ffffff"/>
+  </g>
+  <!-- Subtle mouth -->
+  <rect x="112" y="160" width="32" height="8" fill="#a87058"/>
+  <!-- Crown -->
+  <g filter="url(#glow)">
+    <path d="M72 68 L72 40 L100 54 L128 32 L156 54 L184 40 L184 68 Z" fill="url(#crown)"/>
+    <rect x="122" y="48" width="12" height="12" fill="#ffffff" opacity="0.9"/>
+  </g>
+  <!-- Border accent -->
+  <rect x="6" y="6" width="244" height="244" rx="18" fill="none" stroke="#a855f7" stroke-opacity="0.45" stroke-width="3"/>
+</svg>

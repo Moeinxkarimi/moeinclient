@@ -1,37 +1,38 @@
-// Hotlinked assets directly exported from Stitch HTML designs
+import avatarTop1 from '../assets/images/avatar_top_1.svg';
+import avatarTop2 from '../assets/images/avatar_top_2.svg';
+import avatarTop3 from '../assets/images/avatar_top_3.svg';
+import heroMinecraftWorld from '../assets/images/hero_minecraft_world_1797697214334.jpg';
+import newsCommunityBanner from '../assets/images/news_community_banner.svg';
+import newsFeaturesBanner from '../assets/images/news_features_banner.svg';
+import newsUpdateBanner from '../assets/images/news_update_banner.svg';
+import showcaseCosmetics from '../assets/images/showcase_cosmetics_1797697214958.jpg';
+import showcaseEnvironments from '../assets/images/showcase_environments.svg';
+import showcaseGameplayPvp from '../assets/images/showcase_gameplay_pvp_1797697213812.jpg';
+import storeBundleNebula from '../assets/images/store_bundle_nebula_1797697216944.jpg';
+import storeCloakEclipse from '../assets/images/store_cloak_eclipse.svg';
+import storeEmoteNova from '../assets/images/store_emote_nova.svg';
+import storeHatCybervisor from '../assets/images/store_hat_cybervisor.svg';
+import storePetVoidfox from '../assets/images/store_pet_voidfox.svg';
+import storeWingsCyber from '../assets/images/store_wings_cyber_1797697215510.jpg';
+import tournamentArenaHero from '../assets/images/tournament_arena_hero_1797697215278.jpg';
+
+// Locally bundled assets so the app has zero external image dependencies
 export const STITCH_IMAGES = {
-  avatarTop1:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBJIinmQg-27QzpBtrQyflV1OviKhATODKxncgNiGaTMVmeY-rbpSVIw5AfHSgDjIBVor6ttZHF6nQ5m_BWjAovzC6Wuv6pMWwrH8d62qh7KgBdbsKgxz3NKfLIpURemXOjL_PDcf6QuJby79IYYUuJQv_szdhwL7VDd7epwGwu7au4JB5E-FQlpOeKhDX6mFQc58GidDn01W6_jgMp18iYSgPGGUX5jOIaQvg_aNxrspVOPXQ',
-  avatarTop2:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCWcVffJzLTs0pTBvSn8LgfgKehY5yq4K4iqissrJUnMlhTQcOYtjXDNrbFPv-wYKSlmYFYNcpgOXhuoYofzdqiLUmvSydn-wMfv9z01Zxrp1LBVDLmg-dpMhK7eXk2c_J2QggXee0F9gNMQcrl5_wonG_9rKG47eEMTN9aWl6yqPbZbxbnzYxIgSHz9RqROJ2Ux1fiSI1P18z_QTk-cV3aA3H9dLh8iYGXPzhJN_-bqjAN4e-v',
-  avatarTop3:
-    'https://lh3.googleusercontent.com/aida/ALJJyrClLaedVy9uFZg_iUGBiuJD9gQkARYbSYeA6LMDyEu9xMwmkN0E5VrKzd-slOS8RKr5mIo9tb-8BIDIHU77duHdgdyy1nGfIijB-6l1d7_SSWUvsznipxciLqzJmOqmKWJFfFoRAq6IZOC-bJZsijtWcjDLcr2C9uyJPXNAKPLYfJEeSxWC0Nacfb4hIaaDUJgNTpH_GmcdtQYffjbh-YIa2yFKiGCr_9b2zpMpXzlduJREwT4',
-  heroMinecraftWorld:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC7JgrGpc-nEcrZtlulmd_CXdvxhLZ-kX2kol38xfHq0J4EDs5T2JYZ9FsSdGzG0bYomKIzZMtJxOeh88RhPOAheNYpEMSRLKSMrFFR1BNZZpgZigrMfR4LBQ5GYYqDgi8ZnPlyeC8pogC1qCIpTp9PWHsKyCHRLZHcBPrGFvLLF7AUMgKquvrPeIa2DV5pn-xO-QNibPHRYI2ppSt0dy4EkCAiDXrvdHsU4VFaiHA48v94HaJ767D9k2dpPJCYQA',
-  newsCommunityBanner:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDz_Fi1YXpDTXkCJMOxbq6SC2MhKbWkPKpeoRdjiwCmm5SnqEnhXAu6eY4cm9rBU6Ck4lvAEzDwiP0zwy-iP7aB3icbLC2L3RoMp2JfCJz-rNi6W6hbBPbdPxOYrpSEcMxVCOQ7UMwEBTElWafBDTMJl_cNK7Rfy-tJRb4m45DgicG0_AApTrn-6IYQkI3becKQY7kzSgLWJK9qIS38g6hjudq-lHS3bwV3IO-rIAH7W1XdjKFOqdccJnJTjbss4fY',
-  newsFeaturesBanner:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDsvR74ai_B1hngnadMeweQlg-5sGofLxiuaL1QHpSGNzgWwtHagzHwIjesKBXnXEXEDX71dS2_Uw8aH3e06X9FaGZ9C3IjQbjGG9jXD375t4WpT1FbcSx0iTPE_QIxpmRFKv37h1kWM9eM27GadqlomJ8PhBqtbt3hkxAAnERaXQGNY_SC4ycR-yWhnYGE88HTqC9j1wxImrYVeDfdDv8S6IYSSGFlASilRlq9GNK650dNuK3nj5usq79gxWtP4A',
-  newsUpdateBanner:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD1AYid60JvZoW8_aUC5S5GOEAD34tTq3lnwP73_-uA6DPNAxaymHnu6agO2UnnrBjMyXe0Qq4w1AladRtBYqYnCPMmESM47cedooxV1uyrviXS51VtS_Q9LavjDQ0KChSAVKAGDDXNvuTlNdRGJKLfmwkgvjBrdEuh6AwiiltQ04cwBVFeF2KPDgKLMihncjRY65pHHelQtkwtzlpKtzFSLvq32VuUYOEhfQm4JtFOM5DCHBEwghalEfkgMKU',
-  showcaseCosmetics:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDdMkC9nJI-UBN2mdBtQilHaQXIDcNCBv5vVWBUWVod9hJPJiBrDqKdOZbFUP-q0kcI2OEYTNQ3tcs611BfX7209BdrNGI28FytU4NHgVoAt3hX-DTMCXb98K_7qBwHoiDW28z8O8y0jG3fHi6zeqNf4zeBBF2KL880rw5IOi8O3fiGcQ7f2-gul17iFLzw-p0sfvfJXiAbi_l3xP3ju9WUaaHFsyLllBiDgNtyAKrkCPcQCU1pVC10ze73jOI',
-  showcaseEnvironments:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB42s0aQ8rY2ROLO1IrRHMhThBvn6oDprvD_pt95rQhNHQWQd-Q4m65cJNmXZ65em7v6m48wzLC_yXMNtKtWta-IL5-csDrCMwtyxbIXZW7OIjWqhWvgVKmLKAx8pWoSLcHYkvDztCiDFlMJRj5c3u1HNStHB4Qx7zosNhteMv_wxEqJn86Q6SFfPomn6nSCnDYRnsh_EA4wv-1T1gIQpO0AOLG3SOaDeoCswxsRwThxrs9CidegCKWudKAlC7GLQ',
-  showcaseGameplayPvp:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBnXoBdmHJMrEuTQA_C9fFpeIV6GkKWTGDQbYG4Yg5VLPwlNwPtJ2D1jZlWk6rFCM1csfOoAOyxUg8vyGHGI0JdY0g90YNoaXeM__tIkd4Z6SZW6hngbbNn6y6AMvDPIYTT7-3xHlicLsap3QfEYo7B7uV4Dr0NRwaOgeW8Xi7dPhwqMnZpHeAGPDgNGafkFXmOQm5joDx_liuZrKYmlNJEkoa_tUnu3_VUH3vPT2E5zEh4MofHL9DCaLqIlCU_Zzk',
-  storeBundleNebula:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAtluCN2wONzxnvsfH8y1TGz6yBgp81vFuw5T1BoOQkM0mEEAsKel07ORFUgRXkyOkLqUVboofu5NtqKS9Qr1fcbSzyNKV1GmLINThFouizovcroaqQt-LHDObzvFimsq9j0U-2fKyWp71SC4EKtf-vZ740X9jjiSAuZmAqglZt7eVToKER5UKJNYV3rZdV83rODEC8ye7ETWm6iY48D-OmdORUtV10oJfzOTvgIsH6xBNoKb_DJWz4F0StPRo',
-  storeCloakEclipse:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCn80zcdW3y-vMls0B8q7H6uZxchHkUVS02x3gzGwKEP9Z4UtAmkR5Dc2aKa9VZcDTUfrYIw7CIFOb-WdbLxqHqXLJ8QeMFrW0XVXlpNNKiwWcwOT0i8krx6FeqGwdFjcFttBeN7wJphy4WeCT_1ggy1nBWd8X4erzTtLrfFH49L0uAhY6HMf_kQoOI6fgYdYPGHDWSsPrN3ux3Jl6H0MKqS6fvRqMFQo_9qGQwctTMfRuR3YD4PzWN77F8DtAW',
-  storeEmoteNova:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDU-3XOypTBjtSAk67i6MAy-poLs5RO-_dnM-0q1wyK4ztgYCsqzmxwlZGTOv7V3PfnTu_KwupUGr0jzdzZH0uH9yCGrtEaKPjHQsLz2LnuR1YP-YBTGnGm0U0oZ0WFoZHzNxxY6Ozw-4sWt0Y2uwQ7VPJ8MXzqisa2_e6BWGcAQYDx5Autm2x1bn1uNzfwuO38yVZwUxbgL_zIzsbS_JXiXaq3Ot_qHFsJIZ_keRh8GS6vAAFAsXFu9PYL',
-  storeHatCybervisor:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAI5s7DVxK-JPCbUf3F0poI0syIBr6Nwa2FghTx5deiYaN8_2_Dmykvi85y1wLtsXnsxj_esNrGnGy4gEy2eqQKMZ05bu_CGzCvi_HTFqZXOYK54pk_DpnjeF_IAaGFYKCexxbQnAXDmikmpQKr5AMmfATBNRQQbBxqgek60WWcTtZ70arQqac1DWs5fsfapwN0wFcCKhiJIxdLepFgc5Jo-qyZZFGmx7giaUiCKWnF0IqBrmZOJTeOAw4CpurLcw',
-  storePetVoidfox:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDE9vJ2Lf4yNTs3Gk8uW6G8VdHWnfcJ2Kjv-hzsSy2zKPGaoMWa3a08pKjhLRIWykyxGW0btKngLltAWfGmmW0ikFQd409tXJrVYZXp6ipssmRtkr2LnHn7XQXncmmaeOJJn1DJaj7irawXsfI5OvMsHHM60G00gmcLfJNLeh7uck8rhtbaqjoSBnc97hJq13fBOyawG2YsxEEtXncskBM1DNTAdEAgPzgdbchU2SNw4OA2Lp0FJpeHupTw',
-  storeWingsCyber:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBNc8JoeO4ylBEeQl6t-hm9QZzf0tWSsivTxt2i9bYF6rUSKeoO6DviBUExHPEf8IMqF3rmv6d2TyK5xZicWt1zlD1yZwdmAFt-Bu-iQg2XnG5IxwLPw44cP3SA8jOdrhC31KDtVnsEj9HPH74HYgKiHByTWT_UBJQWYJyZsVvEzx5jKprzNXQfn4UxMGZbW5tLB3b0sdv1l5uIuMHU7hR7kwRrzX0YMAmb9LbGUIr-sbf7wtE5oM-gGSxjIg',
-  tournamentArenaHero:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC-TDbCMNvebliykhNnWTA6KNvHcVPjb-1-3UZozD5SAoVE_tC6kF7QTJp_LNBL3Y03nAvDqMoPpQ-fKvaidWWbo7Apmb5AiZGbJfMcIiSclDelQ9RQkDMSpBs8UsGRjIUyKRJMuv5OyjMA4AuD_7s33wfGOVEm7xVIYMlWE2oEAu6BwZ4fX17UKiAVmW1Vkf-uIG_OmGXRI5BhME1u18FP4xuvMgbWZeydhlObd0QKWy35gP6NhkU6s54b2mL7OA',
+  avatarTop1,
+  avatarTop2,
+  avatarTop3,
+  heroMinecraftWorld,
+  newsCommunityBanner,
+  newsFeaturesBanner,
+  newsUpdateBanner,
+  showcaseCosmetics,
+  showcaseEnvironments,
+  showcaseGameplayPvp,
+  storeBundleNebula,
+  storeCloakEclipse,
+  storeEmoteNova,
+  storeHatCybervisor,
+  storePetVoidfox,
+  storeWingsCyber,
+  tournamentArenaHero,
 } as const;

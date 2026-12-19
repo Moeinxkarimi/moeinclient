@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#3a166e"/>
+      <stop offset="60%" stop-color="#140c29"/>
+      <stop offset="100%" stop-color="#070511"/>
+    </radialGradient>
+    <linearGradient id="cloak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="55%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#0f0722"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="384" height="384" fill="url(#bg)"/>
+  <!-- Eclipse Halo -->
+  <g filter="url(#glow)">
+    <circle cx="192" cy="184" r="108" fill="none" stroke="#c084fc" stroke-width="6" opacity="0.85"/>
+    <circle cx="192" cy="184" r="98" fill="#0b0618"/>
+  </g>
+  <!-- Flowing Cape Shape -->
+  <path d="M126 96 L258 96 L278 318 L192 292 L106 318 Z" fill="url(#cloak)" stroke="#e879f9" stroke-width="3"/>
+  <!-- Inner Eclipse Ring on Cape -->
+  <circle cx="192" cy="196" r="44" fill="#0b0618" stroke="#e879f9" stroke-width="4"/>
+  <path d="M162 172 A40 40 0 0 1 224 218" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <!-- Shoulder Clasps -->
+  <rect x="116" y="88" width="28" height="22" rx="4" fill="#38bdf8"/>
+  <rect x="240" y="88" width="28" height="22" rx="4" fill="#38bdf8"/>
+  <!-- Stardust -->
+  <g fill="#f5d0fe">
+    <circle cx="152" cy="242" r="3"/><circle cx="228" cy="256" r="2.5"/>
+    <circle cx="176" cy="272" r="2"/><circle cx="212" cy="138" r="3"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="50%" stop-color="#22124d"/>
+      <stop offset="100%" stop-color="#0d3247"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="400" cy="225" r="170" fill="#a855f7" opacity="0.14"/>
+  <!-- Floating Modular UI Cards / Shader Layers -->
+  <g transform="translate(170,115) rotate(-8)">
+    <rect width="200" height="130" rx="14" fill="#171230" stroke="#38bdf8" stroke-width="2.5"/>
+    <rect x="20" y="24" width="90" height="14" rx="4" fill="#38bdf8"/>
+    <rect x="20" y="54" width="160" height="10" rx="4" fill="#ffffff" opacity="0.18"/>
+    <rect x="20" y="76" width="130" height="10" rx="4" fill="#ffffff" opacity="0.12"/>
+    <rect x="20" y="98" width="60" height="14" rx="7" fill="#2dd4bf" opacity="0.8"/>
+  </g>
+  <g transform="translate(420,160) rotate(7)">
+    <rect width="210" height="135" rx="14" fill="#1b1236" stroke="#c084fc" stroke-width="2.5"/>
+    <rect x="20" y="24" width="100" height="14" rx="4" fill="#e879f9"/>
+    <rect x="20" y="56" width="170" height="10" rx="4" fill="#ffffff" opacity="0.18"/>
+    <rect x="20" y="78" width="120" height="10" rx="4" fill="#ffffff" opacity="0.12"/>
+    <rect x="20" y="102" width="76" height="14" rx="7" fill="#a855f7"/>
+  </g>
+  <!-- Central glowing prism diamond -->
+  <polygon points="400,118 466,225 400,332 334,225" fill="url(#card)" stroke="#f5d0fe" stroke-width="2"/>
+  <polygon points="400,152 440,225 400,298 360,225" fill="#ffffff" opacity="0.18"/>
+</svg>

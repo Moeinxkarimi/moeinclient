@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 384" width="384" height="384">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="55%" stop-color="#140c29"/>
+      <stop offset="100%" stop-color="#070511"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="384" height="384" fill="url(#bg)"/>
+  <!-- Orbiting Spirit Wisps -->
+  <circle cx="78" cy="144" r="10" fill="#38bdf8" opacity="0.75"/>
+  <circle cx="308" cy="130" r="8" fill="#e879f9" opacity="0.8"/>
+  <circle cx="294" cy="276" r="12" fill="#a855f7" opacity="0.5"/>
+  <!-- Voxel Fox Ears -->
+  <polygon points="94,154 94,74 156,126" fill="#1b1136" stroke="#a855f7" stroke-width="3"/>
+  <polygon points="108,142 108,98 142,126" fill="#e879f9" opacity="0.85"/>
+  <polygon points="290,154 290,74 228,126" fill="#1b1136" stroke="#a855f7" stroke-width="3"/>
+  <polygon points="276,142 276,98 242,126" fill="#e879f9" opacity="0.85"/>
+  <!-- Voxel Fox Head -->
+  <rect x="92" y="132" width="200" height="140" rx="10" fill="#1e1538" stroke="#7c3aed" stroke-width="3"/>
+  <polygon points="92,202 192,272 292,202 292,272 92,272" fill="#120c24"/>
+  <!-- Glowing Snout & Forehead Mark -->
+  <polygon points="146,204 238,204 222,262 162,262" fill="#2e1e54"/>
+  <rect x="174" y="218" width="36" height="22" rx="4" fill="#090714"/>
+  <rect x="180" y="146" width="24" height="24" fill="#38bdf8" transform="rotate(45 192 158)" opacity="0.85"/>
+  <!-- Neon Fox Eyes -->
+  <g filter="url(#glow)">
+    <rect x="116" y="176" width="44" height="16" rx="3" fill="#38bdf8"/>
+    <rect x="224" y="176" width="44" height="16" rx="3" fill="#38bdf8"/>
+    <rect x="132" y="176" width="16" height="16" fill="#e0f2fe"/>
+    <rect x="236" y="176" width="16" height="16" fill="#e0f2fe"/>
+  </g>
+</svg>
