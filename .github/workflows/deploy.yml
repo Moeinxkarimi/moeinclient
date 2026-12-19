@@ -29,8 +29,17 @@ jobs:
       - name: Install dependencies
         run: npm install --no-audit --no-fund
 
+      - name: Type check
+        run: npm run lint
+
       - name: Build
         run: npm run build
+
+      - name: Verify build output
+        run: |
+          test -s dist/index.html
+          test -s dist/404.html
+          test -d dist/assets
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
