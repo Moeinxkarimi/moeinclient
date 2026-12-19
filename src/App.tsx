@@ -27,10 +27,26 @@ const VALID_ROUTES: PageRoute[] = [
 ];
 
 function parseHashRoute(): PageRoute {
-  const raw = window.location.hash.replace(/^#\/?/, '').split('/')[0].toLowerCase();
-  if (VALID_ROUTES.includes(raw as PageRoute)) {
-    return raw as PageRoute;
+  const hashRoute = window.location.hash.replace(/^#\\/?/, '').split('/')[0].toLowerCase();
+  if (VALID_ROUTES.includes(hashRoute as PageRoute)) {
+    return hashRoute as PageRoute;
   }
+
+  // GitHub Pages serves 404.html for direct paths. That page stores the
+  // requested route before returning to the app's project root.
+  try {
+    const redirectedPath = sessionStorage.getItem('moein-gh-pages-path');
+    if (redirectedPath !== null) {
+      sessionStorage.removeItem('moein-gh-pages-path');
+      const redirectedRoute = redirectedPath.replace(/^\\/+/, '').split('/')[0].toLowerCase();
+      if (VALID_ROUTES.includes(redirectedRoute as PageRoute)) {
+        return redirectedRoute as PageRoute;
+      }
+    }
+  } catch {
+    // Storage can be unavailable; fall back to the home page.
+  }
+
   return 'home';
 }
 
