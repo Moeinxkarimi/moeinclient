@@ -1,0 +1,286 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Colors */
+  --color-surface-main: #08090D;
+  --color-surface-secondary: #11131A;
+  --color-surface-elevated: #1A1B20;
+  --color-surface-glass: #161923;
+  --color-on-surface: #F1F0F6;
+  --color-on-surface-variant: #ABAAB0;
+  --color-electric-purple: #7C3AED;
+  --color-on-electric-purple: #FFFFFF;
+  --color-electric-blue: #3B82F6;
+  --color-on-electric-blue: #08090D;
+  --color-subtle-cyan: #06B6D4;
+  --color-on-subtle-cyan: #08090D;
+  --color-primary: #732EE4;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #3F008E;
+  --color-on-primary-container: #EADDFF;
+  --color-secondary: #2573E6;
+  --color-on-secondary: #060606;
+  --color-tertiary: #008399;
+  --color-on-tertiary: #070707;
+  --color-outline: #46464B;
+  --color-outline-variant: #2F3035;
+  --color-success: #22C55E;
+  --color-on-success: #08090D;
+  --color-error: #FF5449;
+  --color-on-error: #08090D;
+
+  /* Border Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+
+  /* Fonts */
+  --font-display: "Lalezar", sans-serif;
+  --font-headline: "Lalezar", sans-serif;
+  --font-title: "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", sans-serif;
+  --font-label: "Spline Sans Mono", monospace;
+
+  /* Type Scale */
+  --text-display-xl: 72px;
+  --text-display-xl--line-height: 82px;
+  --text-display-xl-mobile: 32px;
+  --text-display-xl-mobile--line-height: 40px;
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 58px;
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 46px;
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 30px;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 26px;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 30px;
+  --text-body-md: 15px;
+  --text-body-md--line-height: 26px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 22px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 18px;
+
+  /* Transitions */
+  --ease-hover-snap: cubic-bezier(0.2, 0, 0, 1);
+  --ease-reveal-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-duration-hover-snap: 150ms;
+  --transition-duration-reveal-enter: 500ms;
+}
+
+:root {
+  --lc-bg-main: #08090D;
+  --lc-bg-secondary: #11131A;
+  --lc-bg-glass: rgba(22, 25, 35, 0.74);
+  --lc-purple: #7C3AED;
+  --lc-blue: #3B82F6;
+  --lc-cyan: #06B6D4;
+  --lc-border: rgba(255, 255, 255, 0.09);
+  --lc-glow-purple: rgba(124, 58, 237, 0.42);
+  --lc-glow-blue: rgba(59, 130, 246, 0.32);
+  --lc-glow-cyan: rgba(6, 182, 212, 0.32);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+body {
+  background-color: var(--lc-bg-main);
+  color: #F1F0F6;
+  overflow-x: hidden;
+  font-family: "Vazirmatn", sans-serif;
+}
+
+.font-mono-telemetry {
+  font-family: "Spline Sans Mono", monospace;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Glassmorphism & Neon Borders */
+.lc-glass {
+  background: var(--lc-bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--lc-border);
+  transition: border-color 300ms ease, box-shadow 300ms ease, transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lc-card-hover {
+  position: relative;
+  transition: transform 280ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 280ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 280ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.lc-card-hover:hover {
+  transform: translateY(-6px) scale(1.01);
+  border-color: rgba(124, 58, 237, 0.65);
+  box-shadow: 0 16px 40px -10px var(--lc-glow-purple), 0 0 20px -6px var(--lc-glow-cyan);
+}
+
+/* Neon Button Glow + Sheen Sweep */
+.lc-btn-glow {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 26px -4px rgba(124, 58, 237, 0.7), 0 4px 16px rgba(0, 0, 0, 0.45);
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.lc-btn-glow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.22) 50%, transparent 75%);
+  transform: translateX(120%);
+  transition: transform 550ms cubic-bezier(0.2, 0, 0, 1);
+  pointer-events: none;
+}
+
+.lc-btn-glow:hover::after {
+  transform: translateX(-120%);
+}
+
+.lc-btn-glow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 36px -2px rgba(124, 58, 237, 0.9), 0 0 22px -4px rgba(6, 182, 212, 0.55);
+}
+
+/* Animated Neon Gradient Aura */
+.lc-hero-aura {
+  background:
+    radial-gradient(ellipse 65% 50% at 50% 25%, rgba(124, 58, 237, 0.34), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 75% 40%, rgba(59, 130, 246, 0.26), transparent 65%),
+    radial-gradient(ellipse 40% 35% at 25% 55%, rgba(6, 182, 212, 0.18), transparent 65%);
+  animation: auraPulse 8s ease-in-out infinite alternate;
+}
+
+.lc-cta-gradient {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.32) 0%, rgba(59, 130, 246, 0.26) 50%, rgba(6, 182, 212, 0.2) 100%);
+  animation: ctaShift 10s ease-in-out infinite alternate;
+}
+
+.lc-neon-ring {
+  box-shadow: 0 0 32px rgba(124, 58, 237, 0.45), inset 0 0 18px rgba(6, 182, 212, 0.22);
+  animation: floatSlow 5s ease-in-out infinite, neonPulse 3.5s ease-in-out infinite alternate;
+}
+
+.lc-launcher-glow {
+  box-shadow: 0 20px 60px -15px rgba(124, 58, 237, 0.38), 0 0 28px -8px rgba(59, 130, 246, 0.28);
+}
+
+.lc-arena-glow {
+  box-shadow: 0 20px 60px -15px rgba(124, 58, 237, 0.45), 0 0 30px -10px rgba(6, 182, 212, 0.35);
+}
+
+.lc-rank1-glow {
+  box-shadow: 0 0 42px -6px rgba(124, 58, 237, 0.65), 0 0 24px -8px rgba(6, 182, 212, 0.4);
+}
+
+.lc-bar-anim-1 { animation: barPulse 2.2s ease-in-out infinite alternate; }
+.lc-bar-anim-2 { animation: barPulse 2.2s 0.35s ease-in-out infinite alternate; }
+.lc-bar-anim-3 { animation: barPulse 2.2s 0.7s ease-in-out infinite alternate; }
+
+.lc-reticle-spin {
+  animation: slowSpin 14s linear infinite;
+  transform-origin: center;
+}
+
+.lc-wheel-ring {
+  animation: slowSpin 40s linear infinite;
+  transform-origin: center;
+}
+
+.lc-key-active {
+  animation: keyPress 2.4s ease-in-out infinite;
+}
+
+.lc-modal-pop {
+  animation: lcModalPop 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes auraPulse {
+  0% { opacity: 0.8; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes ctaShift {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(14deg); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes neonPulse {
+  0% { box-shadow: 0 0 22px rgba(124, 58, 237, 0.4), inset 0 0 12px rgba(6, 182, 212, 0.16); }
+  100% { box-shadow: 0 0 40px rgba(124, 58, 237, 0.75), inset 0 0 24px rgba(6, 182, 212, 0.35); }
+}
+
+@keyframes barPulse {
+  0% { transform: scaleY(0.72); transform-origin: bottom; }
+  100% { transform: scaleY(1); transform-origin: bottom; }
+}
+
+@keyframes slowSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes keyPress {
+  0%, 100% { background-color: rgba(124, 58, 237, 0.35); border-color: #7C3AED; color: #FFFFFF; }
+  50% { background-color: rgba(6, 182, 212, 0.25); border-color: #06B6D4; color: #FFFFFF; }
+}
+
+@keyframes lcModalPop {
+  from { opacity: 0; transform: translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lc-hero-aura,
+  .lc-cta-gradient,
+  .lc-neon-ring,
+  .lc-bar-anim-1,
+  .lc-bar-anim-2,
+  .lc-bar-anim-3,
+  .lc-reticle-spin,
+  .lc-wheel-ring,
+  .lc-key-active,
+  .lc-modal-pop {
+    animation: none !important;
+  }
+}

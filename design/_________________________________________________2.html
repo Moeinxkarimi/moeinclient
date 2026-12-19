@@ -1,0 +1,909 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معین کلاینت — لیدربورد بیشترین واچ‌تایم</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cb4201787b86d065===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface-main': '#08090D',
+        'surface-secondary': '#11131A',
+        'surface-elevated': '#1A1B20',
+        'surface-glass': '#161923',
+        'on-surface': '#F1F0F6',
+        'on-surface-variant': '#ABAAB0',
+        'electric-purple': '#7C3AED',
+        'on-electric-purple': '#FFFFFF',
+        'electric-blue': '#3B82F6',
+        'on-electric-blue': '#08090D',
+        'subtle-cyan': '#06B6D4',
+        'on-subtle-cyan': '#08090D',
+        'primary': '#732EE4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#3F008E',
+        'on-primary-container': '#EADDFF',
+        'secondary': '#2573E6',
+        'on-secondary': '#060606',
+        'tertiary': '#008399',
+        'on-tertiary': '#070707',
+        'outline': '#46464B',
+        'outline-variant': '#2F3035',
+        'success': '#22C55E',
+        'on-success': '#08090D',
+        'error': '#FF5449',
+        'on-error': '#08090D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Lalezar"', 'sans-serif'],
+        'headline': ['"Lalezar"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '82px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'hover-snap': '150ms',
+        'reveal-enter': '500ms',
+        'ambient-float': '6000ms',
+      },
+      transitionDelay: {
+        'hover-snap': '0ms',
+        'reveal-enter': '0ms',
+        'ambient-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'reveal-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'ambient-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --lc-bg-main: #08090D;
+      --lc-bg-secondary: #11131A;
+      --lc-bg-glass: rgba(22, 25, 35, 0.74);
+      --lc-purple: #7C3AED;
+      --lc-blue: #3B82F6;
+      --lc-cyan: #06B6D4;
+      --lc-border: rgba(255, 255, 255, 0.09);
+      --lc-glow-purple: rgba(124, 58, 237, 0.42);
+      --lc-glow-cyan: rgba(6, 182, 212, 0.32);
+    }
+
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] { display: none !important; }
+
+    body {
+      background-color: var(--lc-bg-main);
+      color: #F1F0F6;
+      overflow-x: hidden;
+    }
+
+    .font-mono-telemetry {
+      font-family: "Spline Sans Mono", monospace;
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .lc-glass {
+      background: var(--lc-bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--lc-border);
+    }
+
+    .lc-card-hover {
+      position: relative;
+      transition: transform 280ms cubic-bezier(0.2, 0, 0, 1),
+                  border-color 280ms cubic-bezier(0.2, 0, 0, 1),
+                  box-shadow 280ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .lc-card-hover:hover {
+      transform: translateY(-6px) scale(1.01);
+      border-color: rgba(124, 58, 237, 0.65);
+      box-shadow: 0 16px 40px -10px var(--lc-glow-purple), 0 0 20px -6px var(--lc-glow-cyan);
+    }
+
+    .lc-btn-glow {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 26px -4px rgba(124, 58, 237, 0.7), 0 4px 16px rgba(0, 0, 0, 0.45);
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+    }
+
+    .lc-btn-glow::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.22) 50%, transparent 75%);
+      transform: translateX(120%);
+      transition: transform 550ms cubic-bezier(0.2, 0, 0, 1);
+      pointer-events: none;
+    }
+
+    .lc-btn-glow:hover::after {
+      transform: translateX(-120%);
+    }
+
+    .lc-btn-glow:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 36px -2px rgba(124, 58, 237, 0.9), 0 0 22px -4px rgba(6, 182, 212, 0.55);
+    }
+
+    .lc-hero-aura {
+      background:
+        radial-gradient(ellipse 65% 50% at 50% 25%, rgba(124, 58, 237, 0.34), transparent 70%),
+        radial-gradient(ellipse 50% 45% at 75% 40%, rgba(59, 130, 246, 0.26), transparent 65%),
+        radial-gradient(ellipse 40% 35% at 25% 55%, rgba(6, 182, 212, 0.18), transparent 65%);
+      animation: auraPulse 8s ease-in-out infinite alternate;
+    }
+
+    .lc-rank1-glow {
+      box-shadow: 0 0 42px -8px rgba(124, 58, 237, 0.65), 0 0 24px -6px rgba(6, 182, 212, 0.45);
+    }
+
+    @keyframes auraPulse {
+      0% { opacity: 0.8; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1.06); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lc-hero-aura { animation: none; }
+    }
+
+    /* Stylish Scroll Reveal & Micro-Animations */
+    .lc-reveal {
+      transition: opacity 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 650ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--lc-delay, 0ms);
+      will-change: opacity, transform;
+    }
+    html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+      opacity: 0;
+      transform: translateY(22px) scale(0.985);
+      filter: blur(3px);
+    }
+    html.lc-motion-active .lc-reveal.lc-in-view {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    .lc-glass {
+      transition: border-color 300ms ease, box-shadow 300ms ease, transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [role="dialog"]:not([hidden]) > div {
+      animation: lcModalPop 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    @keyframes lcModalPop {
+      from { opacity: 0; transform: translateY(14px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lc-reveal, html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+        transition: none !important;
+      }
+      [role="dialog"]:not([hidden]) > div { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface-main text-on-surface font-body antialiased selection:bg-electric-purple selection:text-on-electric-purple">
+  <div class="min-h-screen flex flex-col overflow-x-hidden pb-24">
+
+    <!-- Scroll Progress Neon Bar -->
+    <div id="scroll-progress" class="fixed top-0 right-0 h-0.5 bg-gradient-to-l from-electric-purple via-electric-blue to-subtle-cyan z-[60] transition-transform duration-hover-snap" style="width: 0%;"></div>
+
+    <!-- Shared Navigation Bar -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-hover-snap bg-surface-main/80 backdrop-blur-md border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Moein Client Logo -->
+        <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-subtle-cyan rounded">
+          <span class="w-9 h-9 rounded-md bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+            <svg class="w-5 h-5 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+              <circle cx="17.5" cy="6.5" r="1.4" class="text-subtle-cyan" fill="currentColor"></circle>
+            </svg>
+          </span>
+          <span class="font-display text-title-lg text-on-surface" data-design-text-token="title-lg">معین کلاینت</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#news" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">اخبار</a>
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#features" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">ویژگی‌ها</a>
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#support" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">پشتیبانی</a>
+          <a href="../lunar-client-store-mobile/LunarClientStoreMobile.html" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">فروشگاه</a>
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#socials" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">شبکه‌های اجتماعی</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-secondary border border-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+            <span class="font-mono-telemetry text-label-sm text-on-surface-variant" data-design-text-token="label-sm">218,500 آنلاین</span>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#download" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg lc-btn-glow hover:bg-primary">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">دانلود</span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-glass text-on-surface border border-outline-variant hover:border-electric-purple">
+            <span id="mobile-menu-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu-drawer" hidden class="lg:hidden bg-surface-secondary/95 backdrop-blur-lg border-b border-outline-variant px-gutter-lg py-gutter-lg">
+        <nav aria-label="منوی موبایل" class="flex flex-col gap-gutter-md">
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#news" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">اخبار</a>
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#features" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">ویژگی‌ها</a>
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#support" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">پشتیبانی</a>
+          <a href="../lunar-client-store-mobile/LunarClientStoreMobile.html" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">فروشگاه</a>
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#socials" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">شبکه‌های اجتماعی</a>
+          <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#download" class="mobile-nav-link inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg mt-2">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span>دانلود کلاینت</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="leaderboard-top" class="flex-1 pt-24 pb-20">
+      <!-- 1. Hero & KPI Summary -->
+      <section class="relative overflow-hidden py-10 lg:py-14">
+        <div class="absolute inset-0 lc-hero-aura pointer-events-none"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-xl mb-gutter-xl">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <span class="font-title text-label-sm text-subtle-cyan uppercase" data-design-text-token="label-sm">رقابت تماشاگران برتر • فصل زمستان</span>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                لیدربورد بیشترین واچ‌تایم
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                برترین همراهان استریم‌ها و ویدیوهای معین کلاینت در چنل روبیکا و یوتیوب؛ هر ماه به نفرات برتر کازمتیک‌های اختصاصی اهدا می‌شود.
+              </p>
+            </div>
+
+            <!-- Live Sync Pill -->
+            <div class="inline-flex items-center gap-3 px-4 py-2.5 rounded-lg lc-glass border border-subtle-cyan/40 self-start lg:self-auto">
+              <span class="w-2.5 h-2.5 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+              <div class="flex flex-col">
+                <span class="font-title text-label-sm text-on-surface">به‌روزرسانی زنده</span>
+                <span class="font-mono-telemetry text-label-sm text-subtle-cyan">SYNC: EVERY 5 MIN</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 KPI Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg mb-12">
+            <div class="rounded-lg lc-glass p-gutter-lg flex items-center justify-between gap-gutter-md">
+              <div>
+                <span class="font-title text-label-sm text-on-surface-variant">مجموع واچ‌تایم فصل</span>
+                <div class="font-display text-headline-md text-on-surface font-mono-telemetry mt-1">148,920h</div>
+              </div>
+              <span class="w-12 h-12 rounded-md bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center text-on-primary-container">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">schedule</span>
+              </span>
+            </div>
+
+            <div class="rounded-lg lc-glass p-gutter-lg flex items-center justify-between gap-gutter-md">
+              <div>
+                <span class="font-title text-label-sm text-on-surface-variant">بینندگان رتبه‌بندی‌شده</span>
+                <div class="font-display text-headline-md text-on-surface font-mono-telemetry mt-1">12,480</div>
+              </div>
+              <span class="w-12 h-12 rounded-md bg-electric-blue/20 border border-electric-blue/50 flex items-center justify-center text-subtle-cyan">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">groups</span>
+              </span>
+            </div>
+
+            <div class="rounded-lg lc-glass p-gutter-lg flex items-center justify-between gap-gutter-md">
+              <div>
+                <span class="font-title text-label-sm text-on-surface-variant">جایزه نفر اول ماه</span>
+                <div class="font-display text-title-lg text-subtle-cyan mt-1">باندل کیهانی سحابی</div>
+              </div>
+              <span class="w-12 h-12 rounded-md bg-subtle-cyan/20 border border-subtle-cyan/50 flex items-center justify-center text-subtle-cyan">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">emoji_events</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 2. Top 3 Podium -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-end">
+            <!-- Rank #2 -->
+            <article class="order-2 lg:order-1 rounded-xl lc-glass lc-card-hover border border-electric-blue/40 p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+              <div class="flex items-center justify-between w-full">
+                <span class="px-3 py-1 rounded-full bg-surface-secondary border border-electric-blue/50 text-subtle-cyan font-mono-telemetry text-label-sm">#2</span>
+                <span class="font-title text-label-sm text-on-primary-container">تماشاگر وفادار</span>
+              </div>
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCWcVffJzLTs0pTBvSn8LgfgKehY5yq4K4iqissrJUnMlhTQcOYtjXDNrbFPv-wYKSlmYFYNcpgOXhuoYofzdqiLUmvSydn-wMfv9z01Zxrp1LBVDLmg-dpMhK7eXk2c_J2QggXee0F9gNMQcrl5_wonG_9rKG47eEMTN9aWl6yqPbZbxbnzYxIgSHz9RqROJ2Ux1fiSI1P18z_QTk-cV3aA3H9dLh8iYGXPzhJN_-bqjAN4e-v" alt="آواتار Parsa_PvP" class="w-24 h-24 rounded-xl object-cover border-2 border-electric-blue" data-stitch-original-src="f10b8d6497295486===../../images/avatar_top2.jpg">
+                <span class="absolute -bottom-2 -left-2 w-8 h-8 rounded-full bg-surface-main border border-electric-blue flex items-center justify-center text-subtle-cyan">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">military_tech</span>
+                </span>
+              </div>
+              <div>
+                <h2 class="font-display text-headline-md text-on-surface font-mono-telemetry">Parsa_PvP</h2>
+                <span class="font-title text-label-sm text-on-surface-variant">چنل روبیکا و یوتیوب</span>
+              </div>
+              <div class="w-full pt-3 border-t border-outline-variant/60 flex items-center justify-between">
+                <span class="font-body text-body-md text-on-surface-variant">واچ‌تایم:</span>
+                <span id="podium-time-2" class="font-mono-telemetry text-title-md text-subtle-cyan">386h 18m</span>
+              </div>
+              <div class="w-full rounded-md bg-surface-secondary/80 px-3 py-2 flex items-center justify-between text-label-sm">
+                <span class="text-on-surface-variant">جایزه فعلی:</span>
+                <span class="text-on-surface font-title">بال‌های سایبری</span>
+              </div>
+            </article>
+
+            <!-- Rank #1 (Center Elevated) -->
+            <article class="order-1 lg:order-2 rounded-xl lc-glass lc-card-hover lc-rank1-glow border border-electric-purple/70 p-gutter-xl flex flex-col items-center text-center gap-gutter-md lg:-translate-y-4">
+              <div class="flex items-center justify-between w-full">
+                <span class="px-3.5 py-1 rounded-full bg-electric-purple text-on-electric-purple font-mono-telemetry text-label-sm font-bold">#1</span>
+                <span class="px-3 py-1 rounded-full bg-subtle-cyan/15 border border-subtle-cyan/40 text-subtle-cyan font-title text-label-sm">اسطوره واچ‌تایم</span>
+              </div>
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJIinmQg-27QzpBtrQyflV1OviKhATODKxncgNiGaTMVmeY-rbpSVIw5AfHSgDjIBVor6ttZHF6nQ5m_BWjAovzC6Wuv6pMWwrH8d62qh7KgBdbsKgxz3NKfLIpURemXOjL_PDcf6QuJby79IYYUuJQv_szdhwL7VDd7epwGwu7au4JB5E-FQlpOeKhDX6mFQc58GidDn01W6_jgMp18iYSgPGGUX5jOIaQvg_aNxrspVOPXQ" alt="آواتار Arya_Craft" class="w-28 h-28 rounded-xl object-cover border-2 border-electric-purple" data-stitch-original-src="14806f3a857418b2===../../images/avatar_top1.jpg">
+                <span class="absolute -bottom-2 -left-2 w-9 h-9 rounded-full bg-electric-purple text-on-electric-purple flex items-center justify-center shadow-lg">
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">workspace_premium</span>
+                </span>
+              </div>
+              <div>
+                <h2 class="font-display text-headline-lg text-on-surface font-mono-telemetry">Arya_Craft</h2>
+                <span class="font-title text-label-sm text-subtle-cyan">عضو ویژه چنل روبیکا</span>
+              </div>
+              <div class="w-full pt-3 border-t border-outline-variant/60 flex items-center justify-between">
+                <span class="font-body text-body-md text-on-surface-variant">واچ‌تایم:</span>
+                <span id="podium-time-1" class="font-mono-telemetry text-headline-md text-on-surface">412h 45m</span>
+              </div>
+              <div class="w-full rounded-md bg-electric-purple/20 border border-electric-purple/40 px-3 py-2 flex items-center justify-between text-label-sm">
+                <span class="text-on-primary-container">جایزه فعلی:</span>
+                <span class="text-on-surface font-title">باندل کیهانی سحابی</span>
+              </div>
+            </article>
+
+            <!-- Rank #3 -->
+            <article class="order-3 rounded-xl lc-glass lc-card-hover border border-subtle-cyan/40 p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+              <div class="flex items-center justify-between w-full">
+                <span class="px-3 py-1 rounded-full bg-surface-secondary border border-subtle-cyan/50 text-subtle-cyan font-mono-telemetry text-label-sm">#3</span>
+                <span class="font-title text-label-sm text-on-primary-container">حامی طلایی</span>
+              </div>
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrClLaedVy9uFZg_iUGBiuJD9gQkARYbSYeA6LMDyEu9xMwmkN0E5VrKzd-slOS8RKr5mIo9tb-8BIDIHU77duHdgdyy1nGfIijB-6l1d7_SSWUvsznipxciLqzJmOqmKWJFfFoRAq6IZOC-bJZsijtWcjDLcr2C9uyJPXNAKPLYfJEeSxWC0Nacfb4hIaaDUJgNTpH_GmcdtQYffjbh-YIa2yFKiGCr_9b2zpMpXzlduJREwT4" alt="آواتار Nika_MC" class="w-24 h-24 rounded-xl object-cover border-2 border-subtle-cyan" data-stitch-original-src="a9f0bcb3c89dad7b===../../images/avatar_top3.jpg">
+                <span class="absolute -bottom-2 -left-2 w-8 h-8 rounded-full bg-surface-main border border-subtle-cyan flex items-center justify-center text-subtle-cyan">
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">star</span>
+                </span>
+              </div>
+              <div>
+                <h2 class="font-display text-headline-md text-on-surface font-mono-telemetry">Nika_MC</h2>
+                <span class="font-title text-label-sm text-on-surface-variant">یوتیوب و روبیکا</span>
+              </div>
+              <div class="w-full pt-3 border-t border-outline-variant/60 flex items-center justify-between">
+                <span class="font-body text-body-md text-on-surface-variant">واچ‌تایم:</span>
+                <span id="podium-time-3" class="font-mono-telemetry text-title-md text-subtle-cyan">354h 05m</span>
+              </div>
+              <div class="w-full rounded-md bg-surface-secondary/80 px-3 py-2 flex items-center justify-between text-label-sm">
+                <span class="text-on-surface-variant">جایزه فعلی:</span>
+                <span class="text-on-surface font-title">شنل کسوف کهکشانی</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Filter Bar & Full Rankings Table (#4 to #12) -->
+      <section class="py-10">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <!-- Controls -->
+          <div class="rounded-xl lc-glass p-gutter-md flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md mb-gutter-lg">
+            <!-- Timeframe Switcher -->
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" data-timeframe="week" class="lb-time-tab px-4 py-2 rounded-md font-title text-label-lg bg-surface-secondary text-on-surface-variant hover:text-on-surface border border-outline-variant transition-colors">این هفته</button>
+              <button type="button" data-timeframe="month" class="lb-time-tab px-4 py-2 rounded-md font-title text-label-lg bg-electric-purple text-on-electric-purple transition-colors">این ماه</button>
+              <button type="button" data-timeframe="all" class="lb-time-tab px-4 py-2 rounded-md font-title text-label-lg bg-surface-secondary text-on-surface-variant hover:text-on-surface border border-outline-variant transition-colors">کل زمان</button>
+            </div>
+
+            <!-- Platform Filter + Search -->
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <select id="platform-filter" aria-label="فیلتر پلتفرم" class="px-4 py-2 rounded-md bg-surface-secondary border border-outline-variant text-on-surface font-title text-label-lg focus:border-electric-purple">
+                <option value="all">همه پلتفرم‌ها</option>
+                <option value="روبیکا">چنل روبیکا</option>
+                <option value="یوتیوب">یوتیوب</option>
+                <option value="توییچ">توییچ</option>
+              </select>
+
+              <div class="relative w-full sm:w-64">
+                <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg pointer-events-none" aria-hidden="true">search</span>
+                <input id="lb-search" type="search" placeholder="جستجوی نام کاربری..." aria-label="جستجوی نام کاربری" class="w-full pr-10 pl-4 py-2 rounded-md bg-surface-secondary border border-outline-variant text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-electric-purple">
+              </div>
+            </div>
+          </div>
+
+          <!-- Leaderboard Table Card -->
+          <div class="rounded-xl lc-glass overflow-hidden border border-outline-variant/70">
+            <div class="overflow-x-auto">
+              <table class="w-full text-right border-collapse">
+                <thead>
+                  <tr class="bg-surface-secondary/90 border-b border-outline-variant text-on-surface-variant font-title text-label-sm">
+                    <th class="py-4 px-5">رتبه</th>
+                    <th class="py-4 px-5">کاربر</th>
+                    <th class="py-4 px-5">پلتفرم فعال</th>
+                    <th class="py-4 px-5">استریک روزانه</th>
+                    <th class="py-4 px-5">مجموع واچ‌تایم</th>
+                    <th class="py-4 px-5">وضعیت جایزه</th>
+                  </tr>
+                </thead>
+                <tbody id="leaderboard-tbody" class="divide-y divide-outline-variant/40">
+                  <!-- Populated dynamically by JS -->
+                </tbody>
+              </table>
+            </div>
+            <div id="lb-empty" hidden class="py-12 text-center">
+              <span class="material-symbols-outlined text-3xl text-subtle-cyan mb-2" aria-hidden="true">person_search</span>
+              <p class="font-title text-title-lg text-on-surface">کاربری با این مشخصات یافت نشد</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Check Your Rank & Watch Time Rewards -->
+      <section class="py-10">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div class="rounded-xl lc-glass border border-electric-purple/40 p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-2">
+              <span class="font-title text-label-sm text-subtle-cyan uppercase">پیگیری امتیاز شخصی</span>
+              <h2 class="font-display text-headline-md text-on-surface">رتبه و واچ‌تایم خود را بررسی کنید</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                نام کاربری ماینکرفت یا آیدی روبیکای خود را وارد کنید تا جایگاه فعلی و فاصله تا جایزه بعدی را ببینید.
+              </p>
+            </div>
+
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <form id="my-rank-form" class="flex flex-wrap sm:flex-nowrap items-center gap-gutter-sm">
+                <input id="my-rank-input" type="text" placeholder="نام کاربری شما (مثلاً Reza_MC)" aria-label="نام کاربری برای بررسی رتبه" class="w-full px-4 py-3 rounded-md bg-surface-main/90 border border-outline-variant text-on-surface font-mono-telemetry text-body-md focus:border-subtle-cyan">
+                <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-md bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg lc-btn-glow whitespace-nowrap">
+                  مشاهده رتبه
+                </button>
+              </form>
+
+              <div id="my-rank-result" class="rounded-lg bg-surface-secondary/80 border border-outline-variant/60 p-4 flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-3">
+                  <span class="px-3 py-1 rounded bg-electric-purple/20 border border-electric-purple/40 font-mono-telemetry text-label-lg text-on-primary-container" id="my-rank-pos">#47</span>
+                  <div>
+                    <div class="font-title text-title-md text-on-surface" id="my-rank-name">کاربر مهمان</div>
+                    <div class="font-body text-label-sm text-on-surface-variant">۱۴ ساعت مانده تا سطح طلایی</div>
+                  </div>
+                </div>
+                <div class="font-mono-telemetry text-title-md text-subtle-cyan" id="my-rank-hours">86h 20m</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="support" class="bg-surface-secondary border-t border-outline-variant/60 pt-section-sm pb-24">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-section-sm border-b border-outline-variant/50">
+          <!-- Brand -->
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html" class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+                <svg class="w-4 h-4 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+                </svg>
+              </span>
+              <span class="font-display text-title-lg text-on-surface">معین کلاینت</span>
+            </a>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              فریم‌ریت دوچندان، +۶۵ ماد داخلی، پشتیبانی از تمام سیستم‌عامل‌ها و کاملاً رایگان.
+            </p>
+          </div>
+
+          <!-- Navigation -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">دسترسی سریع</h3>
+            <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#news" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">اخبار</a>
+            <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">ویژگی‌ها</a>
+            <a href="../lunar-client-store-mobile/LunarClientStoreMobile.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">فروشگاه</a>
+            <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#download" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">دانلود</a>
+          </div>
+
+          <!-- Support -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">پشتیبانی و قوانین</h3>
+            <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#download" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">مرکز راهنما و سوالات متداول</a>
+            <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">وضعیت سرورها</a>
+            <a href="#legal-privacy" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="privacy">حریم خصوصی</a>
+            <a href="#legal-terms" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="terms">شرایط استفاده</a>
+          </div>
+
+          <!-- Socials -->
+          <div id="socials" class="flex flex-col gap-3">
+            <h3 class="font-title text-label-sm text-on-surface uppercase">شبکه‌های اجتماعی</h3>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#socials" aria-label="دیسکورد" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">forum</span>
+              </a>
+              <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#socials" aria-label="یوتیوب" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">smart_display</span>
+              </a>
+              <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html#socials" aria-label="توییتر" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">alternate_email</span>
+              </a>
+              <button type="button" data-rubika-channel aria-label="چنل روبیکا" class="inline-flex items-center gap-2 px-3.5 h-10 rounded bg-surface-glass border border-subtle-cyan/40 hover:border-subtle-cyan text-subtle-cyan hover:text-on-surface font-title text-label-sm transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">campaign</span>
+                <span>چنل روبیکا</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-wrap items-center justify-between gap-gutter-md font-title text-label-sm text-on-surface-variant">
+          <span>© ۲۰۲۶ Moonsworth, LLC — تمامی حقوق محفوظ است.</span>
+          <span>این پروژه وابسته به Mojang یا Microsoft نیست.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Info Feedback Modal -->
+  <div id="info-modal" hidden role="dialog" aria-modal="true" aria-labelledby="info-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-surface-main/80 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-lg lc-glass border border-electric-purple/50 p-gutter-xl flex flex-col gap-gutter-md shadow-2xl">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <span id="info-modal-tag" class="font-title text-label-sm text-subtle-cyan uppercase">معین کلاینت</span>
+          <h3 id="info-modal-title" class="font-display text-headline-md text-on-surface mt-1">اطلاع‌رسانی</h3>
+        </div>
+        <button id="info-modal-close" type="button" aria-label="بستن" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant flex items-center justify-center text-on-surface hover:border-electric-purple">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="info-modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="flex justify-end pt-2">
+        <button id="info-modal-confirm" type="button" class="px-5 py-2.5 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg">متوجه شدم</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menuDrawer = document.getElementById('mobile-menu-drawer');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuBtn && menuDrawer) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !menuDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            menuDrawer.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (menuIcon) menuIcon.textContent = 'menu';
+          } else {
+            menuDrawer.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            if (menuIcon) menuIcon.textContent = 'close';
+          }
+        });
+      }
+
+      // 2. Scroll Progress Bar
+      const scrollProgress = document.getElementById('scroll-progress');
+      window.addEventListener('scroll', function () {
+        if (!scrollProgress) return;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.round((window.scrollY / docHeight) * 100)) : 0;
+        scrollProgress.style.width = pct + '%';
+      }, { passive: true });
+
+      // 3. Leaderboard Data & Rendering
+      const datasets = {
+        week: {
+          podium: ['94h 12m', '88h 40m', '81h 15m'],
+          rows: [
+            { rank: 4, delta: '+2', name: 'Sina_Bedwars', platform: 'روبیکا', streak: '7 روز', time: '76h 50m', reward: 'قرعه‌کشی VIP' },
+            { rank: 5, delta: '+1', name: 'Kian_GG', platform: 'یوتیوب', streak: '6 روز', time: '72h 10m', reward: 'نشان طلایی' },
+            { rank: 6, delta: '-2', name: 'Mahan_TNT', platform: 'روبیکا', streak: '7 روز', time: '68h 35m', reward: 'نشان نقره‌ای' },
+            { rank: 7, delta: '+3', name: 'Tara_Sky', platform: 'توییچ', streak: '5 روز', time: '64h 22m', reward: 'نشان نقره‌ای' },
+            { rank: 8, delta: '—', name: 'Amir_Clutch', platform: 'روبیکا', streak: '6 روز', time: '61h 08m', reward: 'قرعه‌کشی VIP' },
+            { rank: 9, delta: '-1', name: 'Hasti_Pixel', platform: 'یوتیوب', streak: '4 روز', time: '58h 44m', reward: 'قرعه‌کشی VIP' },
+            { rank: 10, delta: '+4', name: 'Dorsa_LP', platform: 'روبیکا', streak: '5 روز', time: '55h 19m', reward: 'قرعه‌کشی VIP' }
+          ]
+        },
+        month: {
+          podium: ['412h 45m', '386h 18m', '354h 05m'],
+          rows: [
+            { rank: 4, delta: '+1', name: 'Sina_Bedwars', platform: 'روبیکا', streak: '28 روز', time: '328h 40m', reward: 'شنل زمستانی' },
+            { rank: 5, delta: '+3', name: 'Kian_GG', platform: 'یوتیوب', streak: '24 روز', time: '311h 15m', reward: 'تاج سایبری' },
+            { rank: 6, delta: '-2', name: 'Mahan_TNT', platform: 'روبیکا', streak: '26 روز', time: '295h 50m', reward: 'ایموت نوا' },
+            { rank: 7, delta: '—', name: 'Tara_Sky', platform: 'توییچ', streak: '21 روز', time: '284h 12m', reward: 'قرعه‌کشی VIP' },
+            { rank: 8, delta: '+2', name: 'Amir_Clutch', platform: 'روبیکا', streak: '19 روز', time: '271h 30m', reward: 'قرعه‌کشی VIP' },
+            { rank: 9, delta: '-1', name: 'Hasti_Pixel', platform: 'یوتیوب', streak: '18 روز', time: '259h 05m', reward: 'قرعه‌کشی VIP' },
+            { rank: 10, delta: '+5', name: 'Dorsa_LP', platform: 'روبیکا', streak: '22 روز', time: '246h 48m', reward: 'قرعه‌کشی VIP' },
+            { rank: 11, delta: '-2', name: 'Erfan_Combo', platform: 'توییچ', streak: '16 روز', time: '231h 10m', reward: 'نشان برنزی' },
+            { rank: 12, delta: '+1', name: 'Yasin_Moein', platform: 'روبیکا', streak: '15 روز', time: '218h 55m', reward: 'نشان برنزی' }
+          ]
+        },
+        all: {
+          podium: ['2,840h 10m', '2,615h 42m', '2,490h 00m'],
+          rows: [
+            { rank: 4, delta: '—', name: 'Sina_Bedwars', platform: 'روبیکا', streak: '142 روز', time: '2,210h 30m', reward: 'اسطوره دائمی' },
+            { rank: 5, delta: '+1', name: 'Kian_GG', platform: 'یوتیوب', streak: '118 روز', time: '2,045h 12m', reward: 'اسطوره دائمی' },
+            { rank: 6, delta: '-1', name: 'Mahan_TNT', platform: 'روبیکا', streak: '105 روز', time: '1,980h 45m', reward: 'حامی الماسی' },
+            { rank: 7, delta: '+2', name: 'Tara_Sky', platform: 'توییچ', streak: '96 روز', time: '1,840h 18m', reward: 'حامی الماسی' },
+            { rank: 8, delta: '—', name: 'Amir_Clutch', platform: 'روبیکا', streak: '89 روز', time: '1,712h 04m', reward: 'حامی طلایی' },
+            { rank: 9, delta: '+1', name: 'Hasti_Pixel', platform: 'یوتیوب', streak: '84 روز', time: '1,650h 50m', reward: 'حامی طلایی' },
+            { rank: 10, delta: '-1', name: 'Dorsa_LP', platform: 'روبیکا', streak: '77 روز', time: '1,590h 22m', reward: 'حامی طلایی' }
+          ]
+        }
+      };
+
+      let activeTimeframe = 'month';
+      const tbody = document.getElementById('leaderboard-tbody');
+      const lbEmpty = document.getElementById('lb-empty');
+      const platformSelect = document.getElementById('platform-filter');
+      const searchInput = document.getElementById('lb-search');
+
+      function renderLeaderboard() {
+        const data = datasets[activeTimeframe] || datasets.month;
+        const p1 = document.getElementById('podium-time-1');
+        const p2 = document.getElementById('podium-time-2');
+        const p3 = document.getElementById('podium-time-3');
+        if (p1) p1.textContent = data.podium[0];
+        if (p2) p2.textContent = data.podium[1];
+        if (p3) p3.textContent = data.podium[2];
+
+        const plat = platformSelect ? platformSelect.value : 'all';
+        const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+
+        const filtered = data.rows.filter(function (r) {
+          const matchPlat = plat === 'all' || r.platform === plat;
+          const matchQuery = !q || r.name.toLowerCase().indexOf(q) !== -1;
+          return matchPlat && matchQuery;
+        });
+
+        if (!tbody) return;
+        tbody.innerHTML = '';
+
+        if (filtered.length === 0) {
+          if (lbEmpty) lbEmpty.removeAttribute('hidden');
+          return;
+        }
+        if (lbEmpty) lbEmpty.setAttribute('hidden', '');
+
+        filtered.forEach(function (r) {
+          const deltaColor = r.delta.startsWith('+') ? 'text-success' : r.delta.startsWith('-') ? 'text-error' : 'text-on-surface-variant';
+          const tr = document.createElement('tr');
+          tr.className = 'hover:bg-surface-elevated/60 transition-colors';
+          tr.innerHTML =
+            '<td class="py-4 px-5">' +
+              '<div class="flex items-center gap-2">' +
+                '<span class="font-mono-telemetry text-title-md text-on-surface">#' + r.rank + '</span>' +
+                '<span class="font-mono-telemetry text-label-sm ' + deltaColor + '">' + r.delta + '</span>' +
+              '</div>' +
+            '</td>' +
+            '<td class="py-4 px-5">' +
+              '<div class="flex items-center gap-3">' +
+                '<span class="w-9 h-9 rounded-md bg-electric-purple/20 border border-electric-purple/40 flex items-center justify-center font-mono-telemetry text-label-lg text-on-primary-container">' + r.name.charAt(0) + '</span>' +
+                '<span class="font-mono-telemetry text-title-md text-on-surface">' + r.name + '</span>' +
+              '</div>' +
+            '</td>' +
+            '<td class="py-4 px-5">' +
+              '<span class="px-2.5 py-1 rounded bg-surface-secondary border border-outline-variant font-title text-label-sm text-subtle-cyan">' + r.platform + '</span>' +
+            '</td>' +
+            '<td class="py-4 px-5 font-body text-body-md text-on-surface-variant">' + r.streak + '</td>' +
+            '<td class="py-4 px-5 font-mono-telemetry text-title-md text-on-surface">' + r.time + '</td>' +
+            '<td class="py-4 px-5">' +
+              '<span class="px-3 py-1 rounded-full bg-electric-purple/20 border border-electric-purple/40 font-title text-label-sm text-on-primary-container">' + r.reward + '</span>' +
+            '</td>';
+          tbody.appendChild(tr);
+        });
+      }
+
+      document.querySelectorAll('.lb-time-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeTimeframe = tab.getAttribute('data-timeframe') || 'month';
+          document.querySelectorAll('.lb-time-tab').forEach(function (t) {
+            t.classList.remove('bg-electric-purple', 'text-on-electric-purple');
+            t.classList.add('bg-surface-secondary', 'text-on-surface-variant', 'border', 'border-outline-variant');
+          });
+          tab.classList.remove('bg-surface-secondary', 'text-on-surface-variant', 'border', 'border-outline-variant');
+          tab.classList.add('bg-electric-purple', 'text-on-electric-purple');
+          renderLeaderboard();
+        });
+      });
+
+      if (platformSelect) platformSelect.addEventListener('change', renderLeaderboard);
+      if (searchInput) searchInput.addEventListener('input', renderLeaderboard);
+
+      // 4. My Rank Lookup
+      const myRankForm = document.getElementById('my-rank-form');
+      if (myRankForm) {
+        myRankForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = ((document.getElementById('my-rank-input') || {}).value || '').trim() || 'Reza_MC';
+          const posEl = document.getElementById('my-rank-pos');
+          const nameEl = document.getElementById('my-rank-name');
+          const hoursEl = document.getElementById('my-rank-hours');
+          const hash = name.split('').reduce(function (acc, ch) { return acc + ch.charCodeAt(0); }, 0);
+          const rankNum = (hash % 85) + 14;
+          const hrs = 210 - rankNum;
+          if (posEl) posEl.textContent = '#' + rankNum;
+          if (nameEl) nameEl.textContent = name;
+          if (hoursEl) hoursEl.textContent = hrs + 'h ' + ((hash % 45) + 10) + 'm';
+        });
+      }
+
+      // 5. Info Modal (Rubika & Legal)
+      const infoModal = document.getElementById('info-modal');
+      const infoTag = document.getElementById('info-modal-tag');
+      const infoTitle = document.getElementById('info-modal-title');
+      const infoBody = document.getElementById('info-modal-body');
+      const infoClose = document.getElementById('info-modal-close');
+      const infoConfirm = document.getElementById('info-modal-confirm');
+
+      function showInfo(tag, title, body) {
+        if (!infoModal) return;
+        infoTag.textContent = tag;
+        infoTitle.textContent = title;
+        infoBody.textContent = body;
+        infoModal.removeAttribute('hidden');
+      }
+
+      if (infoClose && infoModal) infoClose.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+      if (infoConfirm && infoModal) infoConfirm.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+
+      document.querySelectorAll('[data-rubika-channel]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showInfo('شبکه‌های اجتماعی', 'چنل رسمی روبیکا معین کلاینت', 'برای دریافت آخرین آپدیت‌ها، آموزش‌ها و ایونت‌های فارسی به چنل روبیکا با آیدی @MoeinClient_IR بپیوندید.');
+        });
+      });
+
+      document.querySelectorAll('.legal-trigger').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const type = link.getAttribute('data-legal');
+          if (type === 'privacy') {
+            showInfo('قوانین و حریم خصوصی', 'حریم خصوصی معین کلاینت', 'معین کلاینت داده‌های اکانت شما را با رمزنگاری استاندارد محافظت کرده و اطلاعات شخصی را با اشخاص ثالث به اشتراک نمی‌گذارد.');
+          } else {
+            showInfo('قوانین و حریم خصوصی', 'شرایط استفاده از خدمات', 'امتیازات واچ‌تایم به‌صورت خودکار از طریق حساب‌های متصل‌شده محاسبه و در پایان هر ماه جوایز اهدا می‌شوند.');
+          }
+        });
+      });
+
+      renderLeaderboard();
+    })();
+  </script>
+  <!-- Mobile Bottom App Bar -->
+  <nav aria-label="ناوبری سریع موبایل" class="fixed bottom-0 inset-x-0 z-40 bg-surface-main/95 backdrop-blur-lg border-t border-outline-variant/70 px-2 py-1.5 grid grid-cols-5 gap-1">
+    <a href="../lunar-client-home-mobile/LunarClientHomeMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">home</span>
+      <span class="font-title text-[11px]">خانه</span>
+    </a>
+    <a href="../lunar-client-store-mobile/LunarClientStoreMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">shopping_bag</span>
+      <span class="font-title text-[11px]">فروشگاه</span>
+    </a>
+    <a href="../lunar-client-downloads-mobile/LunarClientDownloadsMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">download</span>
+      <span class="font-title text-[11px]">دانلود</span>
+    </a>
+    <a href="../lunar-client-support-mobile/LunarClientSupportMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">support_agent</span>
+      <span class="font-title text-[11px]">پشتیبانی</span>
+    </a>
+    <a href="../lunar-client-profile-mobile/LunarClientProfileMobile.html" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">person</span>
+      <span class="font-title text-[11px]">پروفایل</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (!("IntersectionObserver" in window)) return;
+
+      const targets = document.querySelectorAll("main section, main article, main .lc-glass, footer");
+      if (!targets.length) return;
+
+      targets.forEach(function (el, idx) {
+        el.classList.add("lc-reveal");
+        const stagger = (idx % 4) * 70;
+        el.style.setProperty("--lc-delay", stagger + "ms");
+      });
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("lc-in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.06, rootMargin: "0px 0px -30px 0px" });
+
+      // Mark already-visible elements immediately, animate on scroll for the rest
+      targets.forEach(function (el) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          el.classList.add("lc-in-view");
+        } else {
+          observer.observe(el);
+        }
+      });
+
+      // Enable motion class only after user interaction/scroll so static full-page captures stay 100% visible
+      function activateMotion() {
+        document.documentElement.classList.add("lc-motion-active");
+      }
+      window.addEventListener("scroll", activateMotion, { once: true, passive: true });
+      window.addEventListener("wheel", activateMotion, { once: true, passive: true });
+      window.addEventListener("touchstart", activateMotion, { once: true, passive: true });
+    })();
+  </script>
+
+
+</body></html>

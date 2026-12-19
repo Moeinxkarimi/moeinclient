@@ -1,0 +1,690 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معین کلاینت — گردونه شانس و اهدای جوایز (فعلاً در دسترس نیست)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cb4201787b86d065===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface-main': '#08090D',
+        'surface-secondary': '#11131A',
+        'surface-elevated': '#1A1B20',
+        'surface-glass': '#161923',
+        'on-surface': '#F1F0F6',
+        'on-surface-variant': '#ABAAB0',
+        'electric-purple': '#7C3AED',
+        'on-electric-purple': '#FFFFFF',
+        'electric-blue': '#3B82F6',
+        'on-electric-blue': '#08090D',
+        'subtle-cyan': '#06B6D4',
+        'on-subtle-cyan': '#08090D',
+        'primary': '#732EE4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#3F008E',
+        'on-primary-container': '#EADDFF',
+        'secondary': '#2573E6',
+        'on-secondary': '#060606',
+        'tertiary': '#008399',
+        'on-tertiary': '#070707',
+        'outline': '#46464B',
+        'outline-variant': '#2F3035',
+        'success': '#22C55E',
+        'on-success': '#08090D',
+        'error': '#FF5449',
+        'on-error': '#08090D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Lalezar"', 'sans-serif'],
+        'headline': ['"Lalezar"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '82px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'hover-snap': '150ms',
+        'reveal-enter': '500ms',
+        'ambient-float': '6000ms',
+      },
+      transitionDelay: {
+        'hover-snap': '0ms',
+        'reveal-enter': '0ms',
+        'ambient-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'reveal-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'ambient-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --lc-bg-main: #08090D;
+      --lc-bg-secondary: #11131A;
+      --lc-bg-glass: rgba(22, 25, 35, 0.74);
+      --lc-purple: #7C3AED;
+      --lc-blue: #3B82F6;
+      --lc-cyan: #06B6D4;
+      --lc-border: rgba(255, 255, 255, 0.09);
+      --lc-glow-purple: rgba(124, 58, 237, 0.42);
+      --lc-glow-cyan: rgba(6, 182, 212, 0.32);
+    }
+
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] { display: none !important; }
+
+    body {
+      background-color: var(--lc-bg-main);
+      color: #F1F0F6;
+      overflow-x: hidden;
+    }
+
+    .font-mono-telemetry {
+      font-family: "Spline Sans Mono", monospace;
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .lc-glass {
+      background: var(--lc-bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--lc-border);
+    }
+
+    .lc-card-hover {
+      position: relative;
+      transition: transform 280ms cubic-bezier(0.2, 0, 0, 1),
+                  border-color 280ms cubic-bezier(0.2, 0, 0, 1),
+                  box-shadow 280ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .lc-card-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(124, 58, 237, 0.65);
+      box-shadow: 0 14px 36px -10px var(--lc-glow-purple), 0 0 18px -6px var(--lc-glow-cyan);
+    }
+
+    .lc-btn-glow {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 26px -4px rgba(124, 58, 237, 0.7), 0 4px 16px rgba(0, 0, 0, 0.45);
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+    }
+
+    .lc-btn-glow::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.22) 50%, transparent 75%);
+      transform: translateX(120%);
+      transition: transform 550ms cubic-bezier(0.2, 0, 0, 1);
+      pointer-events: none;
+    }
+
+    .lc-btn-glow:hover::after {
+      transform: translateX(-120%);
+    }
+
+    .lc-btn-glow:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 36px -2px rgba(124, 58, 237, 0.9), 0 0 22px -4px rgba(6, 182, 212, 0.55);
+    }
+
+    .lc-hero-aura {
+      background:
+        radial-gradient(ellipse 65% 50% at 50% 25%, rgba(124, 58, 237, 0.34), transparent 70%),
+        radial-gradient(ellipse 50% 45% at 75% 40%, rgba(59, 130, 246, 0.26), transparent 65%),
+        radial-gradient(ellipse 40% 35% at 25% 55%, rgba(6, 182, 212, 0.18), transparent 65%);
+      animation: auraPulse 8s ease-in-out infinite alternate;
+    }
+
+    .lc-wheel-ring {
+      animation: wheelSlow 28s linear infinite;
+    }
+
+    @keyframes auraPulse {
+      0% { opacity: 0.8; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1.06); }
+    }
+
+    @keyframes wheelSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lc-hero-aura, .lc-wheel-ring { animation: none; }
+    }
+
+    /* Stylish Scroll Reveal & Micro-Animations */
+    .lc-reveal {
+      transition: opacity 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 650ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--lc-delay, 0ms);
+      will-change: opacity, transform;
+    }
+    html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+      opacity: 0;
+      transform: translateY(22px) scale(0.985);
+      filter: blur(3px);
+    }
+    html.lc-motion-active .lc-reveal.lc-in-view {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    .lc-glass {
+      transition: border-color 300ms ease, box-shadow 300ms ease, transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [role="dialog"]:not([hidden]) > div {
+      animation: lcModalPop 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    @keyframes lcModalPop {
+      from { opacity: 0; transform: translateY(14px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lc-reveal, html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+        transition: none !important;
+      }
+      [role="dialog"]:not([hidden]) > div { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface-main text-on-surface font-body antialiased selection:bg-electric-purple selection:text-on-electric-purple">
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- Scroll Progress Neon Bar -->
+    <div id="scroll-progress" class="fixed top-0 right-0 h-0.5 bg-gradient-to-l from-electric-purple via-electric-blue to-subtle-cyan z-[60] transition-transform duration-hover-snap" style="width: 0%;"></div>
+
+    <!-- Shared Navigation Bar -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-hover-snap bg-surface-main/80 backdrop-blur-md border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Moein Client Logo -->
+        <a href="../lunar-client-home/LunarClientHome.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-subtle-cyan rounded">
+          <span class="w-9 h-9 rounded-md bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+            <svg class="w-5 h-5 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+              <circle cx="17.5" cy="6.5" r="1.4" class="text-subtle-cyan" fill="currentColor"></circle>
+            </svg>
+          </span>
+          <span class="font-display text-title-lg text-on-surface" data-design-text-token="title-lg">معین کلاینت</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../lunar-client-home/LunarClientHome.html#news" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">اخبار</a>
+          <a href="../lunar-client-home/LunarClientHome.html#features" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">ویژگی‌ها</a>
+          <a href="../lunar-client-home/LunarClientHome.html#support" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">پشتیبانی</a>
+          <a href="../lunar-client-store/LunarClientStore.html" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">فروشگاه</a>
+          <a href="../lunar-client-home/LunarClientHome.html#socials" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">شبکه‌های اجتماعی</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-secondary border border-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+            <span class="font-mono-telemetry text-label-sm text-on-surface-variant" data-design-text-token="label-sm">218,500 آنلاین</span>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../lunar-client-downloads/LunarClientDownloads.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg lc-btn-glow hover:bg-primary">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">دانلود</span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-glass text-on-surface border border-outline-variant hover:border-electric-purple">
+            <span id="mobile-menu-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu-drawer" hidden class="lg:hidden bg-surface-secondary/95 backdrop-blur-lg border-b border-outline-variant px-gutter-lg py-gutter-lg">
+        <nav aria-label="منوی موبایل" class="flex flex-col gap-gutter-md">
+          <a href="../lunar-client-home/LunarClientHome.html#news" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">اخبار</a>
+          <a href="../lunar-client-home/LunarClientHome.html#features" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">ویژگی‌ها</a>
+          <a href="../lunar-client-home/LunarClientHome.html#support" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">پشتیبانی</a>
+          <a href="../lunar-client-store/LunarClientStore.html" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">فروشگاه</a>
+          <a href="../lunar-client-home/LunarClientHome.html#socials" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">شبکه‌های اجتماعی</a>
+          <a href="../lunar-client-downloads/LunarClientDownloads.html" class="mobile-nav-link inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg mt-2">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span>دانلود کلاینت</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="wheel-top" class="flex-1 pt-24 pb-20">
+      <!-- 1. Temporarily Unavailable Hero & Locked Wheel Preview -->
+      <section class="relative overflow-hidden py-10 lg:py-16">
+        <div class="absolute inset-0 lc-hero-aura pointer-events-none"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div class="rounded-2xl lc-glass border border-electric-purple/40 p-gutter-xl lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center shadow-2xl">
+            <!-- Status Copy & Countdown (7 cols) -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-surface-secondary border border-subtle-cyan/50">
+                <span class="material-symbols-outlined text-subtle-cyan text-base" aria-hidden="true">lock_clock</span>
+                <span class="font-title text-label-sm text-subtle-cyan">فعلاً در دسترس نیست • در حال آماده‌سازی</span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                گردونه شانس و اهدای جوایز
+              </h1>
+
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-2xl" data-design-text-token="body-lg">
+                بخش گردونه شانس و قرعه‌کشی جوایز روزانه معین کلاینت در حال حاضر موقتاً غیرفعال است. تیم ما در حال اتصال سیستم واچ‌تایم و جوایز جدید فصل زمستان است و به‌زودی این بخش بازگشایی می‌شود.
+              </p>
+
+              <!-- Countdown Timer Cards -->
+              <div class="grid grid-cols-3 gap-gutter-sm max-w-md pt-2">
+                <div class="rounded-lg bg-surface-secondary/90 border border-outline-variant p-3 text-center">
+                  <div id="cd-days" class="font-mono-telemetry text-headline-md text-on-surface">04</div>
+                  <div class="font-title text-label-sm text-subtle-cyan mt-0.5">روز</div>
+                </div>
+                <div class="rounded-lg bg-surface-secondary/90 border border-outline-variant p-3 text-center">
+                  <div id="cd-hours" class="font-mono-telemetry text-headline-md text-on-surface">12</div>
+                  <div class="font-title text-label-sm text-subtle-cyan mt-0.5">ساعت</div>
+                </div>
+                <div class="rounded-lg bg-surface-secondary/90 border border-outline-variant p-3 text-center">
+                  <div id="cd-mins" class="font-mono-telemetry text-headline-md text-on-surface">38</div>
+                  <div class="font-title text-label-sm text-subtle-cyan mt-0.5">دقیقه</div>
+                </div>
+              </div>
+
+              <!-- Actions -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-4">
+                <button type="button" disabled aria-disabled="true" class="px-6 py-3 rounded-md bg-surface-secondary border border-outline-variant text-on-surface-variant font-title text-label-lg inline-flex items-center gap-2 cursor-not-allowed opacity-80">
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">lock</span>
+                  <span>چرخاندن گردونه (فعلاً غیرفعال)</span>
+                </button>
+
+                <button type="button" data-rubika-channel class="px-6 py-3 rounded-md bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg lc-btn-glow inline-flex items-center gap-2">
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">campaign</span>
+                  <span>اطلاع از بازگشایی در روبیکا</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Locked Neon Wheel Visual (5 cols) -->
+            <div class="lg:col-span-5 flex flex-col items-center justify-center relative">
+              <div class="relative w-72 h-72 sm:w-80 sm:h-80 flex items-center justify-center">
+                <!-- Outer Neon Ring -->
+                <svg class="w-full h-full lc-wheel-ring opacity-55" viewBox="0 0 240 240" aria-hidden="true">
+                  <circle cx="120" cy="120" r="108" fill="none" stroke="rgba(124, 58, 237, 0.45)" stroke-width="6" stroke-dasharray="14 8"></circle>
+                  <circle cx="120" cy="120" r="92" fill="rgba(17, 19, 26, 0.9)" stroke="rgba(6, 182, 212, 0.45)" stroke-width="2"></circle>
+                  <path d="M120 28 L120 212 M28 120 L212 120 M55 55 L185 185 M185 55 L55 185" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"></path>
+                  <circle cx="120" cy="120" r="32" fill="#161923" stroke="rgba(124, 58, 237, 0.7)" stroke-width="2"></circle>
+                </svg>
+
+                <!-- Frosted Lock Overlay -->
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center p-6">
+                  <div class="w-20 h-20 rounded-full lc-glass border border-subtle-cyan/60 flex items-center justify-center shadow-2xl mb-3">
+                    <span class="material-symbols-outlined text-4xl text-subtle-cyan" aria-hidden="true">lock</span>
+                  </div>
+                  <span class="px-3.5 py-1 rounded-full bg-surface-main/90 border border-electric-purple/50 font-title text-label-sm text-on-primary-container">
+                    در حال ارتقای سیستم جوایز
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Upcoming Rewards Preview -->
+      <section class="py-12">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div class="flex flex-col gap-2 mb-gutter-xl">
+            <span class="font-title text-label-sm text-subtle-cyan uppercase">پیشنمایش جوایز فصل جدید</span>
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface">جوایزی که به‌زودی در گردونه قرار می‌گیرند</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col h-full opacity-90">
+              <div class="relative aspect-square bg-surface-secondary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtluCN2wONzxnvsfH8y1TGz6yBgp81vFuw5T1BoOQkM0mEEAsKel07ORFUgRXkyOkLqUVboofu5NtqKS9Qr1fcbSzyNKV1GmLINThFouizovcroaqQt-LHDObzvFimsq9j0U-2fKyWp71SC4EKtf-vZ740X9jjiSAuZmAqglZt7eVToKER5UKJNYV3rZdV83rODEC8ye7ETWm6iY48D-OmdORUtV10oJfzOTvgIsH6xBNoKb_DJWz4F0StPRo" alt="باندل کیهانی سحابی" class="w-full h-full object-cover" data-stitch-original-src="2625328b8a575f75===../../images/store_bundle_nebula.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-purple/50 text-on-primary-container font-title text-label-sm">جایزه بزرگ</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-1">
+                <h3 class="font-display text-title-lg text-on-surface">باندل کیهانی سحابی</h3>
+                <p class="font-body text-body-md text-on-surface-variant">شانس ویژه برای برترین‌های واچ‌تایم</p>
+              </div>
+            </article>
+
+            <article class="rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col h-full opacity-90">
+              <div class="relative aspect-square bg-surface-secondary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNc8JoeO4ylBEeQl6t-hm9QZzf0tWSsivTxt2i9bYF6rUSKeoO6DviBUExHPEf8IMqF3rmv6d2TyK5xZicWt1zlD1yZwdmAFt-Bu-iQg2XnG5IxwLPw44cP3SA8jOdrhC31KDtVnsEj9HPH74HYgKiHByTWT_UBJQWYJyZsVvEzx5jKprzNXQfn4UxMGZbW5tLB3b0sdv1l5uIuMHU7hR7kwRrzX0YMAmb9LbGUIr-sbf7wtE5oM-gGSxjIg" alt="بال‌های اژدهای سایبری" class="w-full h-full object-cover" data-stitch-original-src="cb720efa671c9878===../../images/store_wings_cyber.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-subtle-cyan/50 text-subtle-cyan font-title text-label-sm">افسانه‌ای</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-1">
+                <h3 class="font-display text-title-lg text-on-surface">بال‌های اژدهای سایبری</h3>
+                <p class="font-body text-body-md text-on-surface-variant">بال نئونی واکنش‌گرا در تمام سرورها</p>
+              </div>
+            </article>
+
+            <article class="rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col h-full opacity-90">
+              <div class="relative aspect-square bg-surface-secondary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCn80zcdW3y-vMls0B8q7H6uZxchHkUVS02x3gzGwKEP9Z4UtAmkR5Dc2aKa9VZcDTUfrYIw7CIFOb-WdbLxqHqXLJ8QeMFrW0XVXlpNNKiwWcwOT0i8krx6FeqGwdFjcFttBeN7wJphy4WeCT_1ggy1nBWd8X4erzTtLrfFH49L0uAhY6HMf_kQoOI6fgYdYPGHDWSsPrN3ux3Jl6H0MKqS6fvRqMFQo_9qGQwctTMfRuR3YD4PzWN77F8DtAW" alt="شنل کسوف کهکشانی" class="w-full h-full object-cover" data-stitch-original-src="325ad5e4e16e2da9===../../images/store_cloak_eclipse.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-blue/50 text-on-primary-container font-title text-label-sm">حماسی</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-1">
+                <h3 class="font-display text-title-lg text-on-surface">شنل کسوف کهکشانی</h3>
+                <p class="font-body text-body-md text-on-surface-variant">شنل متحرک با افکت ستاره‌ای</p>
+              </div>
+            </article>
+
+            <article class="rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col h-full opacity-90">
+              <div class="relative aspect-square bg-surface-secondary">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDE9vJ2Lf4yNTs3Gk8uW6G8VdHWnfcJ2Kjv-hzsSy2zKPGaoMWa3a08pKjhLRIWykyxGW0btKngLltAWfGmmW0ikFQd409tXJrVYZXp6ipssmRtkr2LnHn7XQXncmmaeOJJn1DJaj7irawXsfI5OvMsHHM60G00gmcLfJNLeh7uck8rhtbaqjoSBnc97hJq13fBOyawG2YsxEEtXncskBM1DNTAdEAgPzgdbchU2SNw4OA2Lp0FJpeHupTw" alt="همراه روباه خلأ" class="w-full h-full object-cover" data-stitch-original-src="b43fd92d9fc15996===../../images/store_pet_voidfox.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-subtle-cyan/50 text-subtle-cyan font-title text-label-sm">ویژه</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-1">
+                <h3 class="font-display text-title-lg text-on-surface">همراه روباه خلأ</h3>
+                <p class="font-body text-body-md text-on-surface-variant">پت شناور اختصاصی در لابی و بازی</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Notify Me When Available -->
+      <section class="py-10">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div class="rounded-xl lc-glass border border-subtle-cyan/40 p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-2 max-w-xl">
+              <span class="font-title text-label-sm text-subtle-cyan uppercase">یادآور بازگشایی</span>
+              <h2 class="font-display text-headline-md text-on-surface">به محض فعال شدن گردونه مطلع شوید</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                آیدی روبیکا یا ایمیل خود را ثبت کنید تا اولین نفری باشید که کد شانس رایگان افتتاحیه را دریافت می‌کند.
+              </p>
+            </div>
+
+            <form id="notify-form" class="flex flex-wrap sm:flex-nowrap items-center gap-gutter-sm w-full lg:w-auto">
+              <input id="notify-input" type="text" placeholder="@RubikaID یا ایمیل شما" aria-label="آیدی روبیکا یا ایمیل" class="w-full sm:w-64 px-4 py-3 rounded-md bg-surface-main/90 border border-outline-variant text-on-surface font-mono-telemetry text-body-md focus:border-subtle-cyan">
+              <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-md bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg lc-btn-glow whitespace-nowrap">
+                خبرم کن
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="support" class="bg-surface-secondary border-t border-outline-variant/60 pt-section-sm pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-section-sm border-b border-outline-variant/50">
+          <!-- Brand -->
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../lunar-client-home/LunarClientHome.html" class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+                <svg class="w-4 h-4 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+                </svg>
+              </span>
+              <span class="font-display text-title-lg text-on-surface">معین کلاینت</span>
+            </a>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              فریم‌ریت دوچندان، +۶۵ ماد داخلی، پشتیبانی از تمام سیستم‌عامل‌ها و کاملاً رایگان.
+            </p>
+          </div>
+
+          <!-- Navigation -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">دسترسی سریع</h3>
+            <a href="../lunar-client-home/LunarClientHome.html#news" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">اخبار</a>
+            <a href="../lunar-client-home/LunarClientHome.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">ویژگی‌ها</a>
+            <a href="../lunar-client-store/LunarClientStore.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">فروشگاه</a>
+            <a href="../lunar-client-downloads/LunarClientDownloads.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">دانلود</a>
+          </div>
+
+          <!-- Support -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">پشتیبانی و قوانین</h3>
+            <a href="../lunar-client-downloads/LunarClientDownloads.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">مرکز راهنما و سوالات متداول</a>
+            <a href="../lunar-client-home/LunarClientHome.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">وضعیت سرورها</a>
+            <a href="#legal-privacy" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="privacy">حریم خصوصی</a>
+            <a href="#legal-terms" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="terms">شرایط استفاده</a>
+          </div>
+
+          <!-- Socials -->
+          <div id="socials" class="flex flex-col gap-3">
+            <h3 class="font-title text-label-sm text-on-surface uppercase">شبکه‌های اجتماعی</h3>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="دیسکورد" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">forum</span>
+              </a>
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="یوتیوب" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">smart_display</span>
+              </a>
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="توییتر" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">alternate_email</span>
+              </a>
+              <button type="button" data-rubika-channel aria-label="چنل روبیکا" class="inline-flex items-center gap-2 px-3.5 h-10 rounded bg-surface-glass border border-subtle-cyan/40 hover:border-subtle-cyan text-subtle-cyan hover:text-on-surface font-title text-label-sm transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">campaign</span>
+                <span>چنل روبیکا</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-wrap items-center justify-between gap-gutter-md font-title text-label-sm text-on-surface-variant">
+          <span>© ۲۰۲۶ Moonsworth, LLC — تمامی حقوق محفوظ است.</span>
+          <span>این پروژه وابسته به Mojang یا Microsoft نیست.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Info Feedback Modal -->
+  <div id="info-modal" hidden role="dialog" aria-modal="true" aria-labelledby="info-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-surface-main/80 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-lg lc-glass border border-electric-purple/50 p-gutter-xl flex flex-col gap-gutter-md shadow-2xl">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <span id="info-modal-tag" class="font-title text-label-sm text-subtle-cyan uppercase">معین کلاینت</span>
+          <h3 id="info-modal-title" class="font-display text-headline-md text-on-surface mt-1">اطلاع‌رسانی</h3>
+        </div>
+        <button id="info-modal-close" type="button" aria-label="بستن" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant flex items-center justify-center text-on-surface hover:border-electric-purple">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="info-modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="flex justify-end pt-2">
+        <button id="info-modal-confirm" type="button" class="px-5 py-2.5 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg">متوجه شدم</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menuDrawer = document.getElementById('mobile-menu-drawer');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuBtn && menuDrawer) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !menuDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            menuDrawer.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (menuIcon) menuIcon.textContent = 'menu';
+          } else {
+            menuDrawer.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            if (menuIcon) menuIcon.textContent = 'close';
+          }
+        });
+      }
+
+      // 2. Scroll Progress Bar
+      const scrollProgress = document.getElementById('scroll-progress');
+      window.addEventListener('scroll', function () {
+        if (!scrollProgress) return;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.round((window.scrollY / docHeight) * 100)) : 0;
+        scrollProgress.style.width = pct + '%';
+      }, { passive: true });
+
+      // 3. Info Modal (Notify Me, Rubika Channel, Legal)
+      const infoModal = document.getElementById('info-modal');
+      const infoTag = document.getElementById('info-modal-tag');
+      const infoTitle = document.getElementById('info-modal-title');
+      const infoBody = document.getElementById('info-modal-body');
+      const infoClose = document.getElementById('info-modal-close');
+      const infoConfirm = document.getElementById('info-modal-confirm');
+
+      function showInfo(tag, title, body) {
+        if (!infoModal) return;
+        infoTag.textContent = tag;
+        infoTitle.textContent = title;
+        infoBody.textContent = body;
+        infoModal.removeAttribute('hidden');
+      }
+
+      if (infoClose && infoModal) infoClose.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+      if (infoConfirm && infoModal) infoConfirm.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+
+      const notifyForm = document.getElementById('notify-form');
+      if (notifyForm) {
+        notifyForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const contact = ((document.getElementById('notify-input') || {}).value || '').trim() || '@MoeinClient_IR';
+          showInfo('ثبت یادآور', 'درخواست شما ثبت شد', 'به محض بازگشایی گردونه شانس، اعلان فعال‌سازی به «' + contact + '» ارسال خواهد شد.');
+        });
+      }
+
+      document.querySelectorAll('[data-rubika-channel]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showInfo('شبکه‌های اجتماعی', 'چنل رسمی روبیکا معین کلاینت', 'برای دریافت زمان دقیق بازگشایی گردونه شانس و کدهای هدیه، به چنل روبیکا با آیدی @MoeinClient_IR بپیوندید.');
+        });
+      });
+
+      document.querySelectorAll('.legal-trigger').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const type = link.getAttribute('data-legal');
+          if (type === 'privacy') {
+            showInfo('قوانین و حریم خصوصی', 'حریم خصوصی معین کلاینت', 'معین کلاینت داده‌های اکانت شما را با رمزنگاری استاندارد محافظت کرده و اطلاعات شخصی را با اشخاص ثالث به اشتراک نمی‌گذارد.');
+          } else {
+            showInfo('قوانین و حریم خصوصی', 'شرایط استفاده از خدمات', 'شرایط شرکت در قرعه‌کشی و گردونه شانس همزمان با بازگشایی این بخش منتشر خواهد شد.');
+          }
+        });
+      });
+    })();
+  </script>
+  <!-- Floating Support Widget -->
+  <a href="../lunar-client-support/LunarClientSupport.html" aria-label="پشتیبانی تیکتی و گزارش باگ" class="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-surface-glass/95 backdrop-blur-md border border-electric-purple/60 hover:border-subtle-cyan text-on-surface shadow-lg shadow-electric-purple/25 hover:shadow-subtle-cyan/30 transition-all group">
+    <span class="w-8 h-8 rounded-full bg-electric-purple text-on-electric-purple flex items-center justify-center group-hover:scale-105 transition-transform">
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">support_agent</span>
+    </span>
+    <span class="hidden sm:inline font-title text-label-lg">پشتیبانی و گزارش باگ</span>
+  </a>
+
+  <script>
+    (function () {
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (!("IntersectionObserver" in window)) return;
+
+      const targets = document.querySelectorAll("main section, main article, main .lc-glass, footer");
+      if (!targets.length) return;
+
+      targets.forEach(function (el, idx) {
+        el.classList.add("lc-reveal");
+        const stagger = (idx % 4) * 70;
+        el.style.setProperty("--lc-delay", stagger + "ms");
+      });
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("lc-in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.06, rootMargin: "0px 0px -30px 0px" });
+
+      // Mark already-visible elements immediately, animate on scroll for the rest
+      targets.forEach(function (el) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          el.classList.add("lc-in-view");
+        } else {
+          observer.observe(el);
+        }
+      });
+
+      // Enable motion class only after user interaction/scroll so static full-page captures stay 100% visible
+      function activateMotion() {
+        document.documentElement.classList.add("lc-motion-active");
+      }
+      window.addEventListener("scroll", activateMotion, { once: true, passive: true });
+      window.addEventListener("wheel", activateMotion, { once: true, passive: true });
+      window.addEventListener("touchstart", activateMotion, { once: true, passive: true });
+    })();
+  </script>
+
+
+</body></html>

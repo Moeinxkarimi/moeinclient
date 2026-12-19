@@ -1,0 +1,1125 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معین کلاینت — فروشگاه و کازمتیک‌ها</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cb4201787b86d065===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface-main': '#08090D',
+        'surface-secondary': '#11131A',
+        'surface-elevated': '#1A1B20',
+        'surface-glass': '#161923',
+        'on-surface': '#F1F0F6',
+        'on-surface-variant': '#ABAAB0',
+        'electric-purple': '#7C3AED',
+        'on-electric-purple': '#FFFFFF',
+        'electric-blue': '#3B82F6',
+        'on-electric-blue': '#08090D',
+        'subtle-cyan': '#06B6D4',
+        'on-subtle-cyan': '#08090D',
+        'primary': '#732EE4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#3F008E',
+        'on-primary-container': '#EADDFF',
+        'secondary': '#2573E6',
+        'on-secondary': '#060606',
+        'tertiary': '#008399',
+        'on-tertiary': '#070707',
+        'outline': '#46464B',
+        'outline-variant': '#2F3035',
+        'success': '#22C55E',
+        'on-success': '#08090D',
+        'error': '#FF5449',
+        'on-error': '#08090D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Lalezar"', 'sans-serif'],
+        'headline': ['"Lalezar"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '82px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'hover-snap': '150ms',
+        'reveal-enter': '500ms',
+        'ambient-float': '6000ms',
+      },
+      transitionDelay: {
+        'hover-snap': '0ms',
+        'reveal-enter': '0ms',
+        'ambient-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'reveal-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'ambient-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --lc-bg-main: #08090D;
+      --lc-bg-secondary: #11131A;
+      --lc-bg-glass: rgba(22, 25, 35, 0.74);
+      --lc-purple: #7C3AED;
+      --lc-blue: #3B82F6;
+      --lc-cyan: #06B6D4;
+      --lc-border: rgba(255, 255, 255, 0.09);
+      --lc-glow-purple: rgba(124, 58, 237, 0.42);
+      --lc-glow-cyan: rgba(6, 182, 212, 0.32);
+    }
+
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] { display: none !important; }
+
+    body {
+      background-color: var(--lc-bg-main);
+      color: #F1F0F6;
+      overflow-x: hidden;
+    }
+
+    .font-mono-telemetry {
+      font-family: "Spline Sans Mono", monospace;
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .lc-glass {
+      background: var(--lc-bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--lc-border);
+    }
+
+    .lc-card-hover {
+      position: relative;
+      transition: transform 280ms cubic-bezier(0.2, 0, 0, 1),
+                  border-color 280ms cubic-bezier(0.2, 0, 0, 1),
+                  box-shadow 280ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .lc-card-hover:hover {
+      transform: translateY(-6px) scale(1.01);
+      border-color: rgba(124, 58, 237, 0.65);
+      box-shadow: 0 16px 40px -10px var(--lc-glow-purple), 0 0 20px -6px var(--lc-glow-cyan);
+    }
+
+    .lc-btn-glow {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 26px -4px rgba(124, 58, 237, 0.7), 0 4px 16px rgba(0, 0, 0, 0.45);
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+    }
+
+    .lc-btn-glow::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.22) 50%, transparent 75%);
+      transform: translateX(120%);
+      transition: transform 550ms cubic-bezier(0.2, 0, 0, 1);
+      pointer-events: none;
+    }
+
+    .lc-btn-glow:hover::after {
+      transform: translateX(-120%);
+    }
+
+    .lc-btn-glow:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 36px -2px rgba(124, 58, 237, 0.9), 0 0 22px -4px rgba(6, 182, 212, 0.55);
+    }
+
+    .lc-hero-aura {
+      background:
+        radial-gradient(ellipse 65% 50% at 50% 25%, rgba(124, 58, 237, 0.34), transparent 70%),
+        radial-gradient(ellipse 50% 45% at 75% 40%, rgba(59, 130, 246, 0.26), transparent 65%),
+        radial-gradient(ellipse 40% 35% at 25% 55%, rgba(6, 182, 212, 0.18), transparent 65%);
+      animation: auraPulse 8s ease-in-out infinite alternate;
+    }
+
+    .lc-cta-gradient {
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.28) 0%, rgba(59, 130, 246, 0.22) 50%, rgba(6, 182, 212, 0.18) 100%);
+    }
+
+    @keyframes auraPulse {
+      0% { opacity: 0.8; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1.06); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lc-hero-aura { animation: none; }
+    }
+
+    /* Stylish Scroll Reveal & Micro-Animations */
+    .lc-reveal {
+      transition: opacity 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 650ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--lc-delay, 0ms);
+      will-change: opacity, transform;
+    }
+    html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+      opacity: 0;
+      transform: translateY(22px) scale(0.985);
+      filter: blur(3px);
+    }
+    html.lc-motion-active .lc-reveal.lc-in-view {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    .lc-glass {
+      transition: border-color 300ms ease, box-shadow 300ms ease, transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [role="dialog"]:not([hidden]) > div {
+      animation: lcModalPop 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    @keyframes lcModalPop {
+      from { opacity: 0; transform: translateY(14px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lc-reveal, html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+        transition: none !important;
+      }
+      [role="dialog"]:not([hidden]) > div { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface-main text-on-surface font-body antialiased selection:bg-electric-purple selection:text-on-electric-purple">
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- Scroll Progress Neon Bar -->
+    <div id="scroll-progress" class="fixed top-0 right-0 h-0.5 bg-gradient-to-l from-electric-purple via-electric-blue to-subtle-cyan z-[60] transition-transform duration-hover-snap" style="width: 0%;"></div>
+
+    <!-- Shared Navigation Bar -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-hover-snap bg-surface-main/80 backdrop-blur-md border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Moein Client Logo -->
+        <a href="../lunar-client-home/LunarClientHome.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-subtle-cyan rounded">
+          <span class="w-9 h-9 rounded-md bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+            <svg class="w-5 h-5 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+              <circle cx="17.5" cy="6.5" r="1.4" class="text-subtle-cyan" fill="currentColor"></circle>
+            </svg>
+          </span>
+          <span class="font-display text-title-lg text-on-surface" data-design-text-token="title-lg">معین کلاینت</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../lunar-client-home/LunarClientHome.html#news" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">اخبار</a>
+          <a href="../lunar-client-home/LunarClientHome.html#features" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">ویژگی‌ها</a>
+          <a href="../lunar-client-home/LunarClientHome.html#support" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">پشتیبانی</a>
+          <a href="#store-top" aria-current="page" class="font-title text-label-lg text-on-surface border-b-2 border-electric-purple pb-0.5 transition-colors duration-hover-snap" data-design-text-token="label-lg">فروشگاه</a>
+          <a href="../lunar-client-home/LunarClientHome.html#socials" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">شبکه‌های اجتماعی</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-secondary border border-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+            <span class="font-mono-telemetry text-label-sm text-on-surface-variant" data-design-text-token="label-sm">218,500 آنلاین</span>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../lunar-client-home/LunarClientHome.html#download" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg lc-btn-glow hover:bg-primary">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">دانلود</span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-glass text-on-surface border border-outline-variant hover:border-electric-purple">
+            <span id="mobile-menu-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu-drawer" hidden class="lg:hidden bg-surface-secondary/95 backdrop-blur-lg border-b border-outline-variant px-gutter-lg py-gutter-lg">
+        <nav aria-label="منوی موبایل" class="flex flex-col gap-gutter-md">
+          <a href="../lunar-client-home/LunarClientHome.html#news" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">اخبار</a>
+          <a href="../lunar-client-home/LunarClientHome.html#features" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">ویژگی‌ها</a>
+          <a href="../lunar-client-home/LunarClientHome.html#support" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">پشتیبانی</a>
+          <a href="#store-top" class="mobile-nav-link font-title text-label-lg text-on-primary-container py-2 border-b border-outline-variant/40">فروشگاه</a>
+          <a href="../lunar-client-home/LunarClientHome.html#socials" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">شبکه‌های اجتماعی</a>
+          <a href="../lunar-client-home/LunarClientHome.html#download" class="mobile-nav-link inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg mt-2">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span>دانلود کلاینت</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="store-top" class="flex-1 pt-24 pb-20">
+      <!-- 1. Store Hero & Featured Bundle -->
+      <section class="relative overflow-hidden py-10 lg:py-16">
+        <div class="absolute inset-0 lc-hero-aura pointer-events-none"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <!-- Header Row with Cart Button -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-2">
+              <span class="font-title text-label-sm text-subtle-cyan uppercase" data-design-text-token="label-sm">فروشگاه رسمی کازمتیک</span>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                فروشگاه و کازمتیک‌های معین
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+                استایل خود را در تمام سرورهای ماینکرفت با بال‌های نئونی، شنل‌های متحرک، ایموت‌ها و پت‌های اختصاصی متمایز کنید.
+              </p>
+            </div>
+
+            <!-- Shopping Cart Trigger -->
+            <button id="open-cart-btn" type="button" class="inline-flex items-center gap-3 px-5 py-3 rounded-lg lc-glass border border-electric-purple/50 hover:border-subtle-cyan text-on-surface transition-colors">
+              <span class="material-symbols-outlined text-subtle-cyan" aria-hidden="true">shopping_bag</span>
+              <span class="font-title text-label-lg" data-design-text-token="label-lg">سبد خرید</span>
+              <span id="cart-count-badge" class="font-mono-telemetry text-label-sm px-2.5 py-0.5 rounded-full bg-electric-purple text-on-electric-purple">1</span>
+            </button>
+          </div>
+
+          <!-- Featured Bundle Spotlight Card -->
+          <article class="rounded-xl lc-glass border border-electric-purple/40 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch shadow-2xl">
+            <div class="lg:col-span-7 relative min-h-[260px] lg:min-h-[380px] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtluCN2wONzxnvsfH8y1TGz6yBgp81vFuw5T1BoOQkM0mEEAsKel07ORFUgRXkyOkLqUVboofu5NtqKS9Qr1fcbSzyNKV1GmLINThFouizovcroaqQt-LHDObzvFimsq9j0U-2fKyWp71SC4EKtf-vZ740X9jjiSAuZmAqglZt7eVToKER5UKJNYV3rZdV83rODEC8ye7ETWm6iY48D-OmdORUtV10oJfzOTvgIsH6xBNoKb_DJWz4F0StPRo" alt="پیش‌نمایش باندل کیهانی سحابی شامل بال و شنل نئونی" class="w-full h-full object-cover" data-stitch-original-src="2625328b8a575f75===../../images/store_bundle_nebula.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-main/90 via-transparent to-transparent lg:bg-gradient-to-l lg:from-surface-main/80 lg:via-transparent"></div>
+              <div class="absolute top-4 right-4 flex items-center gap-2">
+                <span class="px-3 py-1 rounded-full bg-electric-purple text-on-electric-purple font-title text-label-sm">پیشنهاد ویژه فصل</span>
+                <span class="px-3 py-1 rounded-full bg-surface-main/85 border border-subtle-cyan/50 text-subtle-cyan font-mono-telemetry text-label-sm">30% OFF</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg bg-surface-secondary/70">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-title text-label-sm text-on-primary-container" data-design-text-token="label-sm">باندل افسانه‌ای</span>
+                  <span class="font-mono-telemetry text-label-sm text-subtle-cyan">۴ آیتم کامل</span>
+                </div>
+                <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                  باندل کیهانی سحابی (Nebula)
+                </h2>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  شامل بال‌های نئونی سحابی با افکت ذرات بنفش و فیروزه‌ای، شنل کهکشانی متحرک، ایموت پرواز فضایی و تاج سایبری.
+                </p>
+
+                <ul class="grid grid-cols-2 gap-2 pt-2">
+                  <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+                    <span class="material-symbols-outlined text-subtle-cyan text-base" aria-hidden="true">check_circle</span>
+                    <span>بال‌های سحابی</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+                    <span class="material-symbols-outlined text-subtle-cyan text-base" aria-hidden="true">check_circle</span>
+                    <span>شنل کهکشانی</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+                    <span class="material-symbols-outlined text-subtle-cyan text-base" aria-hidden="true">check_circle</span>
+                    <span>ایموت لِویتیشن</span>
+                  </li>
+                  <li class="flex items-center gap-2 font-body text-body-md text-on-surface">
+                    <span class="material-symbols-outlined text-subtle-cyan text-base" aria-hidden="true">check_circle</span>
+                    <span>افکت هاله پلاسما</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="pt-gutter-md border-t border-outline-variant/60 flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-baseline gap-3">
+                  <span class="font-display text-headline-lg text-on-surface font-mono-telemetry">$19.99</span>
+                  <span class="font-mono-telemetry text-body-md text-on-surface-variant line-through">$28.50</span>
+                </div>
+                <button type="button" data-add-cart data-id="nebula-bundle" data-name="باندل کیهانی سحابی" data-price="19.99" data-category="باندل" data-image="../../images/store_bundle_nebula.jpg" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-electric-purple text-on-electric-purple font-title text-label-lg lc-btn-glow hover:bg-primary">
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">add_shopping_cart</span>
+                  <span>افزودن به سبد خرید</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. Filter Toolbar & Cosmetics Catalog -->
+      <section class="py-10 lg:py-14">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <!-- Category Filter & Search Controls -->
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md p-gutter-md rounded-xl lc-glass mb-gutter-xl">
+            <!-- Category Tabs -->
+            <div role="tablist" aria-label="دسته‌بندی کازمتیک‌ها" class="flex flex-wrap items-center gap-2">
+              <button type="button" data-filter-cat="all" class="store-tab px-4 py-2 rounded-md font-title text-label-lg bg-electric-purple text-on-electric-purple transition-colors">همه موارد</button>
+              <button type="button" data-filter-cat="wings" class="store-tab px-4 py-2 rounded-md font-title text-label-lg bg-surface-secondary text-on-surface-variant hover:text-on-surface border border-outline-variant transition-colors">بال‌ها</button>
+              <button type="button" data-filter-cat="cloaks" class="store-tab px-4 py-2 rounded-md font-title text-label-lg bg-surface-secondary text-on-surface-variant hover:text-on-surface border border-outline-variant transition-colors">شنل‌ها</button>
+              <button type="button" data-filter-cat="emotes" class="store-tab px-4 py-2 rounded-md font-title text-label-lg bg-surface-secondary text-on-surface-variant hover:text-on-surface border border-outline-variant transition-colors">ایموت‌ها</button>
+              <button type="button" data-filter-cat="accessories" class="store-tab px-4 py-2 rounded-md font-title text-label-lg bg-surface-secondary text-on-surface-variant hover:text-on-surface border border-outline-variant transition-colors">اکسسوری و پت</button>
+              <button type="button" data-filter-cat="bundles" class="store-tab px-4 py-2 rounded-md font-title text-label-lg bg-surface-secondary text-on-surface-variant hover:text-on-surface border border-outline-variant transition-colors">باندل‌ها</button>
+            </div>
+
+            <!-- Search Input -->
+            <div class="relative w-full lg:w-72">
+              <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg pointer-events-none" aria-hidden="true">search</span>
+              <input id="store-search" type="search" placeholder="جستجوی کازمتیک..." aria-label="جستجوی کازمتیک" class="w-full pr-10 pl-4 py-2 rounded-md bg-surface-secondary border border-outline-variant text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-electric-purple focus:ring-1 focus:ring-electric-purple">
+            </div>
+          </div>
+
+          <!-- Cosmetics Grid -->
+          <div id="cosmetics-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Item 1: Cyber Dragon Wings -->
+            <article data-item-cat="wings" data-item-title="بال‌های اژدهای سایبری cyber dragon wings" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNc8JoeO4ylBEeQl6t-hm9QZzf0tWSsivTxt2i9bYF6rUSKeoO6DviBUExHPEf8IMqF3rmv6d2TyK5xZicWt1zlD1yZwdmAFt-Bu-iQg2XnG5IxwLPw44cP3SA8jOdrhC31KDtVnsEj9HPH74HYgKiHByTWT_UBJQWYJyZsVvEzx5jKprzNXQfn4UxMGZbW5tLB3b0sdv1l5uIuMHU7hR7kwRrzX0YMAmb9LbGUIr-sbf7wtE5oM-gGSxjIg" alt="بال‌های اژدهای سایبری" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="cb720efa671c9878===../../images/store_wings_cyber.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-purple/50 text-on-primary-container font-title text-label-sm">افسانه‌ای</span>
+                <span class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-surface-main/85 text-subtle-cyan font-mono-telemetry text-label-sm">ANIMATED</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">بال‌ها</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">بال‌های اژدهای سایبری</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">بال‌های مکانیکی با نورپردازی نئون بنفش و فیروزه‌ای واکنش‌گرا.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$12.50</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="بال‌های اژدهای سایبری" data-cat="بال‌ها" data-rarity="افسانه‌ای" data-price="12.50" data-desc="بال‌های مکانیکی سه‌بعدی با افکت حرکت پویا هنگام پرش و دویدن در ماینکرفت." data-image="../../images/store_wings_cyber.jpg" aria-label="پیش‌نمایش بال‌های اژدهای سایبری" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="cyber-wings" data-name="بال‌های اژدهای سایبری" data-price="12.50" data-category="بال‌ها" data-image="../../images/store_wings_cyber.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2: Eclipse Cloak -->
+            <article data-item-cat="cloaks" data-item-title="شنل کسوف کهکشانی eclipse cloak" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCn80zcdW3y-vMls0B8q7H6uZxchHkUVS02x3gzGwKEP9Z4UtAmkR5Dc2aKa9VZcDTUfrYIw7CIFOb-WdbLxqHqXLJ8QeMFrW0XVXlpNNKiwWcwOT0i8krx6FeqGwdFjcFttBeN7wJphy4WeCT_1ggy1nBWd8X4erzTtLrfFH49L0uAhY6HMf_kQoOI6fgYdYPGHDWSsPrN3ux3Jl6H0MKqS6fvRqMFQo_9qGQwctTMfRuR3YD4PzWN77F8DtAW" alt="شنل کسوف کهکشانی" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="325ad5e4e16e2da9===../../images/store_cloak_eclipse.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-blue/50 text-on-primary-container font-title text-label-sm">حماسی</span>
+                <span class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-surface-main/85 text-subtle-cyan font-mono-telemetry text-label-sm">60 FPS</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">شنل‌ها</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">شنل کسوف کهکشانی</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">شنل ابسیدیانی با بافت ستاره‌ای متحرک و فیزیک موج‌دار روان.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$9.99</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="شنل کسوف کهکشانی" data-cat="شنل‌ها" data-rarity="حماسی" data-price="9.99" data-desc="شنل اختصاصی با شیدر درونی سحابی که در تاریکی شب می‌درخشد." data-image="../../images/store_cloak_eclipse.jpg" aria-label="پیش‌نمایش شنل کسوف کهکشانی" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="eclipse-cloak" data-name="شنل کسوف کهکشانی" data-price="9.99" data-category="شنل‌ها" data-image="../../images/store_cloak_eclipse.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3: Nova Levitation Emote -->
+            <article data-item-cat="emotes" data-item-title="ایموت پرواز نوا nova levitation emote" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDU-3XOypTBjtSAk67i6MAy-poLs5RO-_dnM-0q1wyK4ztgYCsqzmxwlZGTOv7V3PfnTu_KwupUGr0jzdzZH0uH9yCGrtEaKPjHQsLz2LnuR1YP-YBTGnGm0U0oZ0WFoZHzNxxY6Ozw-4sWt0Y2uwQ7VPJ8MXzqisa2_e6BWGcAQYDx5Autm2x1bn1uNzfwuO38yVZwUxbgL_zIzsbS_JXiXaq3Ot_qHFsJIZ_keRh8GS6vAAFAsXFu9PYL" alt="ایموت پرواز نوا" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="9644a15b243799c0===../../images/store_emote_nova.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-subtle-cyan/50 text-subtle-cyan font-title text-label-sm">ویژه</span>
+                <span class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-surface-main/85 text-on-primary-container font-mono-telemetry text-label-sm">EMOTE</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">ایموت‌ها</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">ایموت پرواز نوا</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">شناور شدن در هوا به همراه حلقه‌های انرژی فیروزه‌ای و بنفش.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$7.50</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="ایموت پرواز نوا" data-cat="ایموت‌ها" data-rarity="ویژه" data-price="7.50" data-desc="با فشردن کلید B در لابی و سرورها، کاراکتر شما با هاله انرژی به هوا بلند می‌شود." data-image="../../images/store_emote_nova.jpg" aria-label="پیش‌نمایش ایموت پرواز نوا" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="nova-emote" data-name="ایموت پرواز نوا" data-price="7.50" data-category="ایموت‌ها" data-image="../../images/store_emote_nova.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 4: Cyber Visor Crown -->
+            <article data-item-cat="accessories" data-item-title="تاج و ویزور سایبری cyber visor crown" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAI5s7DVxK-JPCbUf3F0poI0syIBr6Nwa2FghTx5deiYaN8_2_Dmykvi85y1wLtsXnsxj_esNrGnGy4gEy2eqQKMZ05bu_CGzCvi_HTFqZXOYK54pk_DpnjeF_IAaGFYKCexxbQnAXDmikmpQKr5AMmfATBNRQQbBxqgek60WWcTtZ70arQqac1DWs5fsfapwN0wFcCKhiJIxdLepFgc5Jo-qyZZFGmx7giaUiCKWnF0IqBrmZOJTeOAw4CpurLcw" alt="تاج و ویزور سایبری" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="4937c433c26fdf4f===../../images/store_hat_cybervisor.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-purple/50 text-on-primary-container font-title text-label-sm">کمیاب</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">اکسسوری و پت</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">تاج و ویزور سایبری</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">ویزور هولوگرافیک پیشرفته با قابلیت تغییر رنگ از منوی کلاینت.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$6.00</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="تاج و ویزور سایبری" data-cat="اکسسوری و پت" data-rarity="کمیاب" data-price="6.00" data-desc="سازگار با تمام اسکین‌های ماینکرفت همراه با اسلایدر تغییر رنگ نئون." data-image="../../images/store_hat_cybervisor.jpg" aria-label="پیش‌نمایش تاج و ویزور سایبری" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="cyber-visor" data-name="تاج و ویزور سایبری" data-price="6.00" data-category="اکسسوری و پت" data-image="../../images/store_hat_cybervisor.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 5: Void Fox Companion Pet -->
+            <article data-item-cat="accessories" data-item-title="همراه روباه خلأ void fox pet" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDE9vJ2Lf4yNTs3Gk8uW6G8VdHWnfcJ2Kjv-hzsSy2zKPGaoMWa3a08pKjhLRIWykyxGW0btKngLltAWfGmmW0ikFQd409tXJrVYZXp6ipssmRtkr2LnHn7XQXncmmaeOJJn1DJaj7irawXsfI5OvMsHHM60G00gmcLfJNLeh7uck8rhtbaqjoSBnc97hJq13fBOyawG2YsxEEtXncskBM1DNTAdEAgPzgdbchU2SNw4OA2Lp0FJpeHupTw" alt="همراه روباه خلأ" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="b43fd92d9fc15996===../../images/store_pet_voidfox.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-purple/50 text-on-primary-container font-title text-label-sm">افسانه‌ای</span>
+                <span class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-surface-main/85 text-subtle-cyan font-mono-telemetry text-label-sm">PET</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">اکسسوری و پت</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">همراه روباه خلأ</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">پت شناور هوشمند که در تمام مپ‌ها و لابی‌ها کنار شما حرکت می‌کند.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$14.00</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="همراه روباه خلأ" data-cat="اکسسوری و پت" data-rarity="افسانه‌ای" data-price="14.00" data-desc="پت اختصاصی با انیمیشن چرخش و دنبال کردن نرم بدون تداخل در PvP." data-image="../../images/store_pet_voidfox.jpg" aria-label="پیش‌نمایش همراه روباه خلأ" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="void-fox" data-name="همراه روباه خلأ" data-price="14.00" data-category="اکسسوری و پت" data-image="../../images/store_pet_voidfox.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 6: Celestial Wings -->
+            <article data-item-cat="wings" data-item-title="بال‌های آسمانی سلستیا celestial wings" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdMkC9nJI-UBN2mdBtQilHaQXIDcNCBv5vVWBUWVod9hJPJiBrDqKdOZbFUP-q0kcI2OEYTNQ3tcs611BfX7209BdrNGI28FytU4NHgVoAt3hX-DTMCXb98K_7qBwHoiDW28z8O8y0jG3fHi6zeqNf4zeBBF2KL880rw5IOi8O3fiGcQ7f2-gul17iFLzw-p0sfvfJXiAbi_l3xP3ju9WUaaHFsyLllBiDgNtyAKrkCPcQCU1pVC10ze73jOI" alt="بال‌های آسمانی سلستیا" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="7679e2f7a952afc8===../../images/showcase_cosmetics.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-blue/50 text-on-primary-container font-title text-label-sm">حماسی</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">بال‌ها</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">بال‌های آسمانی سلستیا</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">پرهای بلورین درخشان با افکت دنباله‌دار هنگام سقوط و پرواز.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$11.00</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="بال‌های آسمانی سلستیا" data-cat="بال‌ها" data-rarity="حماسی" data-price="11.00" data-desc="پرهای کریستالی با نورپردازی بنفش و آبی، محبوب‌ترین بال میان بازیکنان Bedwars." data-image="../../images/showcase_cosmetics.jpg" aria-label="پیش‌نمایش بال‌های آسمانی سلستیا" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="celestial-wings" data-name="بال‌های آسمانی سلستیا" data-price="11.00" data-category="بال‌ها" data-image="../../images/showcase_cosmetics.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 7: Winter Cup Cloak -->
+            <article data-item-cat="cloaks" data-item-title="شنل جام زمستانی winter cup cloak" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz_Fi1YXpDTXkCJMOxbq6SC2MhKbWkPKpeoRdjiwCmm5SnqEnhXAu6eY4cm9rBU6Ck4lvAEzDwiP0zwy-iP7aB3icbLC2L3RoMp2JfCJz-rNi6W6hbBPbdPxOYrpSEcMxVCOQ7UMwEBTElWafBDTMJl_cNK7Rfy-tJRb4m45DgicG0_AApTrn-6IYQkI3becKQY7kzSgLWJK9qIS38g6hjudq-lHS3bwV3IO-rIAH7W1XdjKFOqdccJnJTjbss4fY" alt="شنل جام زمستانی" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="0fff10e889721dc0===../../images/news_community_banner.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-subtle-cyan/50 text-subtle-cyan font-title text-label-sm">نسخه محدود</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">شنل‌ها</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">شنل جام زمستانی</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">شنل یادبود مسابقات زمستانی با طرح نئونی و افکت کریستال یخ.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$8.50</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="شنل جام زمستانی" data-cat="شنل‌ها" data-rarity="نسخه محدود" data-price="8.50" data-desc="شنل ویژه فصل زمستان که تنها در بازه تورنمنت رسمی در دسترس است." data-image="../../images/news_community_banner.jpg" aria-label="پیش‌نمایش شنل جام زمستانی" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="winter-cloak" data-name="شنل جام زمستانی" data-price="8.50" data-category="شنل‌ها" data-image="../../images/news_community_banner.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 8: Lunar Pro Starter Bundle -->
+            <article data-item-cat="bundles" data-item-title="پک استارتر حرفه‌ای معین starter bundle" class="cosmetic-card h-full rounded-lg lc-glass lc-card-hover overflow-hidden flex flex-col">
+              <div class="relative aspect-square bg-surface-secondary overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtluCN2wONzxnvsfH8y1TGz6yBgp81vFuw5T1BoOQkM0mEEAsKel07ORFUgRXkyOkLqUVboofu5NtqKS9Qr1fcbSzyNKV1GmLINThFouizovcroaqQt-LHDObzvFimsq9j0U-2fKyWp71SC4EKtf-vZ740X9jjiSAuZmAqglZt7eVToKER5UKJNYV3rZdV83rODEC8ye7ETWm6iY48D-OmdORUtV10oJfzOTvgIsH6xBNoKb_DJWz4F0StPRo" alt="پک استارتر حرفه‌ای معین" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="2625328b8a575f75===../../images/store_bundle_nebula.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded bg-surface-main/85 border border-electric-purple/50 text-on-primary-container font-title text-label-sm">پرفروش</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">باندل‌ها</span>
+                  <h3 class="font-display text-title-lg text-on-surface mt-1">پک استارتر حرفه‌ای</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-1 text-pretty">ترکیب شنل کلاسیک، ایموت پیروزی و باندانا با تخفیف ویژه.</p>
+                </div>
+                <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between gap-2">
+                  <span class="font-mono-telemetry text-title-md text-on-surface">$14.99</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-preview-item data-name="پک استارتر حرفه‌ای" data-cat="باندل‌ها" data-rarity="پرفروش" data-price="14.99" data-desc="بهترین انتخاب برای شروع شخصی‌سازی اکانت ماینکرفت شما در معین کلاینت." data-image="../../images/store_bundle_nebula.jpg" aria-label="پیش‌نمایش پک استارتر حرفه‌ای" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant hover:border-subtle-cyan flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+                      <span class="material-symbols-outlined text-lg" aria-hidden="true">visibility</span>
+                    </button>
+                    <button type="button" data-add-cart data-id="starter-bundle" data-name="پک استارتر حرفه‌ای" data-price="14.99" data-category="باندل‌ها" data-image="../../images/store_bundle_nebula.jpg" class="px-3.5 py-2 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-sm">
+                      افزودن
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Empty Filter State -->
+          <div id="empty-store-state" hidden class="py-16 text-center rounded-xl lc-glass">
+            <span class="material-symbols-outlined text-4xl text-subtle-cyan mb-2" aria-hidden="true">search_off</span>
+            <p class="font-title text-title-lg text-on-surface">هیچ کازمتیکی با این فیلتر پیدا نشد</p>
+            <p class="font-body text-body-md text-on-surface-variant mt-1">عبارت جستجو را تغییر دهید یا دسته‌بندی را روی «همه موارد» قرار دهید.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Creator Support & Gifting Banner -->
+      <section class="py-12">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div class="rounded-xl lc-cta-gradient border border-electric-purple/40 p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-2 max-w-xl">
+              <span class="font-title text-label-sm text-subtle-cyan uppercase">حمایت از تولیدکنندگان محتوا</span>
+              <h2 class="font-display text-headline-md text-on-surface">کد کریتور محبوب خود را وارد کنید</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                با ثبت کد کریتور، ۵٪ از مبلغ خرید شما مستقیماً به استریمر یا یوتیوبر مورد علاقه‌تان تعلق می‌گیرد و از تخفیف ویژه برخوردار می‌شوید.
+              </p>
+            </div>
+
+            <form id="creator-code-form" class="flex flex-wrap sm:flex-nowrap items-center gap-gutter-sm w-full lg:w-auto">
+              <input id="creator-code-input" type="text" placeholder="مثال: LUNARPRO" aria-label="کد کریتور" class="w-full sm:w-56 px-4 py-3 rounded-md bg-surface-main/90 border border-outline-variant text-on-surface font-mono-telemetry text-body-md focus:border-subtle-cyan focus:ring-1 focus:ring-subtle-cyan">
+              <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-md bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg lc-btn-glow whitespace-nowrap">
+                اعمال کد
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="support" class="bg-surface-secondary border-t border-outline-variant/60 pt-section-sm pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-section-sm border-b border-outline-variant/50">
+          <!-- Brand -->
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../lunar-client-home/LunarClientHome.html" class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+                <svg class="w-4 h-4 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+                </svg>
+              </span>
+              <span class="font-display text-title-lg text-on-surface">معین کلاینت</span>
+            </a>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              فریم‌ریت دوچندان، +۶۵ ماد داخلی، پشتیبانی از تمام سیستم‌عامل‌ها و کاملاً رایگان.
+            </p>
+          </div>
+
+          <!-- Navigation -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">دسترسی سریع</h3>
+            <a href="../lunar-client-home/LunarClientHome.html#news" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">اخبار</a>
+            <a href="../lunar-client-home/LunarClientHome.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">ویژگی‌ها</a>
+            <a href="#store-top" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">فروشگاه</a>
+            <a href="../lunar-client-home/LunarClientHome.html#download" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">دانلود</a>
+          </div>
+
+          <!-- Support -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">پشتیبانی و قوانین</h3>
+            <a href="../lunar-client-home/LunarClientHome.html#download" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">مرکز راهنما و سوالات متداول</a>
+            <a href="../lunar-client-home/LunarClientHome.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">وضعیت سرورها</a>
+            <a href="#legal-privacy" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="privacy">حریم خصوصی</a>
+            <a href="#legal-terms" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="terms">شرایط استفاده</a>
+          </div>
+
+          <!-- Socials -->
+          <div id="socials" class="flex flex-col gap-3">
+            <h3 class="font-title text-label-sm text-on-surface uppercase">شبکه‌های اجتماعی</h3>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="دیسکورد" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">forum</span>
+              </a>
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="یوتیوب" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">smart_display</span>
+              </a>
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="توییتر" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">alternate_email</span>
+              </a>
+              <button type="button" data-rubika-channel aria-label="چنل روبیکا" class="inline-flex items-center gap-2 px-3.5 h-10 rounded bg-surface-glass border border-subtle-cyan/40 hover:border-subtle-cyan text-subtle-cyan hover:text-on-surface font-title text-label-sm transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">campaign</span>
+                <span>چنل روبیکا</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-wrap items-center justify-between gap-gutter-md font-title text-label-sm text-on-surface-variant">
+          <span>© ۲۰۲۶ Moonsworth, LLC — تمامی حقوق محفوظ است.</span>
+          <span>این پروژه وابسته به Mojang یا Microsoft نیست.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Shopping Cart Drawer Modal -->
+  <div id="cart-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cart-modal-title" class="fixed inset-0 z-50 flex justify-end bg-surface-main/80 backdrop-blur-md">
+    <div class="w-full max-w-md h-full bg-surface-secondary border-r border-electric-purple/40 p-gutter-xl flex flex-col justify-between gap-gutter-lg overflow-y-auto">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between border-b border-outline-variant/60 pb-4">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-subtle-cyan" aria-hidden="true">shopping_bag</span>
+            <h3 id="cart-modal-title" class="font-display text-headline-md text-on-surface">سبد خرید شما</h3>
+          </div>
+          <button id="cart-close-btn" type="button" aria-label="بستن سبد خرید" class="w-9 h-9 rounded bg-surface-glass border border-outline-variant flex items-center justify-center text-on-surface hover:border-electric-purple">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="cart-items-list" class="flex flex-col gap-3"></div>
+      </div>
+
+      <div class="border-t border-outline-variant/60 pt-4 flex flex-col gap-gutter-md">
+        <div>
+          <label for="mc-username" class="block font-title text-label-sm text-on-surface-variant mb-1.5">نام کاربری ماینکرفت (IGN)</label>
+          <input id="mc-username" type="text" placeholder="Steve_Pro" class="w-full px-3.5 py-2.5 rounded bg-surface-main border border-outline-variant text-on-surface font-mono-telemetry text-body-md focus:border-electric-purple">
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-title text-label-lg text-on-surface-variant">جمع کل</span>
+          <span id="cart-total-price" class="font-display text-headline-md text-on-surface font-mono-telemetry">$19.99</span>
+        </div>
+        <button id="cart-checkout-btn" type="button" class="w-full py-3 rounded-md bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg lc-btn-glow">
+          تکمیل خرید و فعال‌سازی آنی
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cosmetic Quick Preview Modal -->
+  <div id="preview-modal" hidden role="dialog" aria-modal="true" aria-labelledby="preview-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-surface-main/80 backdrop-blur-md">
+    <div class="w-full max-w-lg rounded-xl lc-glass border border-electric-purple/50 overflow-hidden shadow-2xl">
+      <div class="relative aspect-video bg-surface-secondary">
+        <img id="preview-modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBNc8JoeO4ylBEeQl6t-hm9QZzf0tWSsivTxt2i9bYF6rUSKeoO6DviBUExHPEf8IMqF3rmv6d2TyK5xZicWt1zlD1yZwdmAFt-Bu-iQg2XnG5IxwLPw44cP3SA8jOdrhC31KDtVnsEj9HPH74HYgKiHByTWT_UBJQWYJyZsVvEzx5jKprzNXQfn4UxMGZbW5tLB3b0sdv1l5uIuMHU7hR7kwRrzX0YMAmb9LbGUIr-sbf7wtE5oM-gGSxjIg" alt="پیش‌نمایش کازمتیک" class="w-full h-full object-cover" data-stitch-original-src="cb720efa671c9878===../../images/store_wings_cyber.jpg">
+        <button id="preview-modal-close" type="button" aria-label="بستن پیش‌نمایش" class="absolute top-3 left-3 w-9 h-9 rounded bg-surface-main/85 border border-outline-variant flex items-center justify-center text-on-surface hover:border-electric-purple">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-2">
+          <span id="preview-modal-cat" class="font-title text-label-sm text-subtle-cyan">کازمتیک</span>
+          <span id="preview-modal-rarity" class="px-2.5 py-0.5 rounded bg-surface-secondary border border-electric-purple/40 font-title text-label-sm text-on-primary-container">افسانه‌ای</span>
+        </div>
+        <h3 id="preview-modal-title" class="font-display text-headline-md text-on-surface">نام آیتم</h3>
+        <p id="preview-modal-desc" class="font-body text-body-md text-on-surface-variant text-pretty"></p>
+        <div class="pt-3 border-t border-outline-variant/60 flex items-center justify-between">
+          <span id="preview-modal-price" class="font-mono-telemetry text-headline-md text-on-surface">$12.50</span>
+          <button id="preview-modal-add" type="button" class="px-6 py-2.5 rounded-md bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg lc-btn-glow">
+            افزودن به سبد خرید
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Info Feedback Modal -->
+  <div id="info-modal" hidden role="dialog" aria-modal="true" aria-labelledby="info-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-surface-main/80 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-lg lc-glass border border-electric-purple/50 p-gutter-xl flex flex-col gap-gutter-md shadow-2xl">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <span id="info-modal-tag" class="font-title text-label-sm text-subtle-cyan uppercase">فروشگاه معین</span>
+          <h3 id="info-modal-title" class="font-display text-headline-md text-on-surface mt-1">اعلان</h3>
+        </div>
+        <button id="info-modal-close" type="button" aria-label="بستن" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant flex items-center justify-center text-on-surface hover:border-electric-purple">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="info-modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="flex justify-end pt-2">
+        <button id="info-modal-confirm" type="button" class="px-5 py-2.5 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg">متوجه شدم</button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="2625328b8a575f75===../../images/store_bundle_nebula.jpg">
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menuDrawer = document.getElementById('mobile-menu-drawer');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuBtn && menuDrawer) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !menuDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            menuDrawer.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (menuIcon) menuIcon.textContent = 'menu';
+          } else {
+            menuDrawer.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            if (menuIcon) menuIcon.textContent = 'close';
+          }
+        });
+      }
+
+      // 2. Scroll Progress Bar
+      const scrollProgress = document.getElementById('scroll-progress');
+      window.addEventListener('scroll', function () {
+        if (!scrollProgress) return;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.round((window.scrollY / docHeight) * 100)) : 0;
+        scrollProgress.style.width = pct + '%';
+      }, { passive: true });
+
+      // 3. Category & Search Filtering
+      let activeCategory = 'all';
+      const searchInput = document.getElementById('store-search');
+      const cards = Array.from(document.querySelectorAll('.cosmetic-card'));
+      const emptyState = document.getElementById('empty-store-state');
+
+      function applyFilters() {
+        const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        let visibleCount = 0;
+        cards.forEach(function (card) {
+          const cat = card.getAttribute('data-item-cat');
+          const title = (card.getAttribute('data-item-title') || '').toLowerCase();
+          const matchCat = activeCategory === 'all' || cat === activeCategory;
+          const matchSearch = !q || title.indexOf(q) !== -1;
+          if (matchCat && matchSearch) {
+            card.removeAttribute('hidden');
+            visibleCount++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+        if (emptyState) {
+          if (visibleCount === 0) emptyState.removeAttribute('hidden');
+          else emptyState.setAttribute('hidden', '');
+        }
+      }
+
+      document.querySelectorAll('.store-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCategory = tab.getAttribute('data-filter-cat') || 'all';
+          document.querySelectorAll('.store-tab').forEach(function (t) {
+            t.classList.remove('bg-electric-purple', 'text-on-electric-purple');
+            t.classList.add('bg-surface-secondary', 'text-on-surface-variant', 'border', 'border-outline-variant');
+          });
+          tab.classList.remove('bg-surface-secondary', 'text-on-surface-variant', 'border', 'border-outline-variant');
+          tab.classList.add('bg-electric-purple', 'text-on-electric-purple');
+          applyFilters();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+
+      // 4. Interactive Shopping Cart
+      const cartItems = [
+        { id: 'nebula-bundle', name: 'باندل کیهانی سحابی', price: 19.99, category: 'باندل', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAtluCN2wONzxnvsfH8y1TGz6yBgp81vFuw5T1BoOQkM0mEEAsKel07ORFUgRXkyOkLqUVboofu5NtqKS9Qr1fcbSzyNKV1GmLINThFouizovcroaqQt-LHDObzvFimsq9j0U-2fKyWp71SC4EKtf-vZ740X9jjiSAuZmAqglZt7eVToKER5UKJNYV3rZdV83rODEC8ye7ETWm6iY48D-OmdORUtV10oJfzOTvgIsH6xBNoKb_DJWz4F0StPRo', qty: 1 }
+      ];
+      const cartModal = document.getElementById('cart-modal');
+      const cartList = document.getElementById('cart-items-list');
+      const cartBadge = document.getElementById('cart-count-badge');
+      const cartTotalEl = document.getElementById('cart-total-price');
+
+      function renderCart() {
+        if (!cartList) return;
+        cartList.innerHTML = '';
+        let total = 0;
+        let count = 0;
+        cartItems.forEach(function (item, idx) {
+          total += item.price * item.qty;
+          count += item.qty;
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-3 p-3 rounded-lg bg-surface-main/70 border border-outline-variant/60';
+          row.innerHTML =
+            '<div class="flex items-center gap-3">' +
+              '<img src="' + item.image + '" alt="' + item.name + '" class="w-12 h-12 rounded object-cover" />' +
+              '<div>' +
+                '<div class="font-title text-label-lg text-on-surface">' + item.name + '</div>' +
+                '<div class="font-mono-telemetry text-label-sm text-subtle-cyan">$' + item.price.toFixed(2) + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<button type="button" data-remove-idx="' + idx + '" aria-label="حذف آیتم" class="w-8 h-8 rounded bg-surface-secondary border border-outline-variant flex items-center justify-center text-on-surface-variant hover:text-error">' +
+              '<span class="material-symbols-outlined text-base" aria-hidden="true">delete</span>' +
+            '</button>';
+          cartList.appendChild(row);
+        });
+        if (cartItems.length === 0) {
+          cartList.innerHTML = '<p class="font-body text-body-md text-on-surface-variant text-center py-6">سبد خرید شما خالی است.</p>';
+        }
+        if (cartBadge) cartBadge.textContent = String(count);
+        if (cartTotalEl) cartTotalEl.textContent = '$' + total.toFixed(2);
+      }
+
+      if (cartList) {
+        cartList.addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-remove-idx]');
+          if (!btn) return;
+          const idx = parseInt(btn.getAttribute('data-remove-idx'), 10);
+          if (!isNaN(idx)) {
+            cartItems.splice(idx, 1);
+            renderCart();
+          }
+        });
+      }
+
+      function addToCart(item) {
+        const existing = cartItems.find(function (i) { return i.id === item.id; });
+        if (existing) existing.qty += 1;
+        else cartItems.push(Object.assign({ qty: 1 }, item));
+        renderCart();
+      }
+
+      document.querySelectorAll('[data-add-cart]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          addToCart({
+            id: btn.getAttribute('data-id'),
+            name: btn.getAttribute('data-name'),
+            price: parseFloat(btn.getAttribute('data-price') || '0'),
+            category: btn.getAttribute('data-category'),
+            image: btn.getAttribute('data-image')
+          });
+          if (cartModal) cartModal.removeAttribute('hidden');
+        });
+      });
+
+      const openCartBtn = document.getElementById('open-cart-btn');
+      const closeCartBtn = document.getElementById('cart-close-btn');
+      if (openCartBtn && cartModal) {
+        openCartBtn.addEventListener('click', function () {
+          renderCart();
+          cartModal.removeAttribute('hidden');
+        });
+      }
+      if (closeCartBtn && cartModal) {
+        closeCartBtn.addEventListener('click', function () { cartModal.setAttribute('hidden', ''); });
+      }
+
+      // 5. Preview Modal
+      const previewModal = document.getElementById('preview-modal');
+      const previewImg = document.getElementById('preview-modal-img');
+      const previewCat = document.getElementById('preview-modal-cat');
+      const previewRarity = document.getElementById('preview-modal-rarity');
+      const previewTitle = document.getElementById('preview-modal-title');
+      const previewDesc = document.getElementById('preview-modal-desc');
+      const previewPrice = document.getElementById('preview-modal-price');
+      const previewAddBtn = document.getElementById('preview-modal-add');
+      const previewCloseBtn = document.getElementById('preview-modal-close');
+      let currentPreviewItem = null;
+
+      document.querySelectorAll('[data-preview-item]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentPreviewItem = {
+            id: btn.getAttribute('data-name'),
+            name: btn.getAttribute('data-name'),
+            category: btn.getAttribute('data-cat'),
+            rarity: btn.getAttribute('data-rarity'),
+            price: parseFloat(btn.getAttribute('data-price') || '0'),
+            desc: btn.getAttribute('data-desc'),
+            image: btn.getAttribute('data-image')
+          };
+          if (previewImg) previewImg.src = currentPreviewItem.image;
+          if (previewCat) previewCat.textContent = currentPreviewItem.category;
+          if (previewRarity) previewRarity.textContent = currentPreviewItem.rarity;
+          if (previewTitle) previewTitle.textContent = currentPreviewItem.name;
+          if (previewDesc) previewDesc.textContent = currentPreviewItem.desc;
+          if (previewPrice) previewPrice.textContent = '$' + currentPreviewItem.price.toFixed(2);
+          if (previewModal) previewModal.removeAttribute('hidden');
+        });
+      });
+
+      if (previewCloseBtn && previewModal) {
+        previewCloseBtn.addEventListener('click', function () { previewModal.setAttribute('hidden', ''); });
+      }
+      if (previewAddBtn && previewModal) {
+        previewAddBtn.addEventListener('click', function () {
+          if (currentPreviewItem) {
+            addToCart(currentPreviewItem);
+            previewModal.setAttribute('hidden', '');
+            if (cartModal) cartModal.removeAttribute('hidden');
+          }
+        });
+      }
+
+      // 6. Info Modal (Checkout, Creator Code, Legal)
+      const infoModal = document.getElementById('info-modal');
+      const infoTag = document.getElementById('info-modal-tag');
+      const infoTitle = document.getElementById('info-modal-title');
+      const infoBody = document.getElementById('info-modal-body');
+      const infoClose = document.getElementById('info-modal-close');
+      const infoConfirm = document.getElementById('info-modal-confirm');
+
+      function showInfo(tag, title, body) {
+        if (!infoModal) return;
+        infoTag.textContent = tag;
+        infoTitle.textContent = title;
+        infoBody.textContent = body;
+        infoModal.removeAttribute('hidden');
+      }
+
+      if (infoClose && infoModal) infoClose.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+      if (infoConfirm && infoModal) infoConfirm.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+
+      const checkoutBtn = document.getElementById('cart-checkout-btn');
+      if (checkoutBtn) {
+        checkoutBtn.addEventListener('click', function () {
+          const username = (document.getElementById('mc-username') || {}).value || 'بازیکن معین';
+          if (cartModal) cartModal.setAttribute('hidden', '');
+          showInfo('تایید سفارش', 'کازمتیک‌ها آماده فعال‌سازی هستند', 'سفارش برای اکانت «' + username + '» ثبت شد. پس از ورود به لانچر معین کلاینت، آیتم‌ها از منوی Cosmetics قابل استفاده هستند.');
+        });
+      }
+
+      const creatorForm = document.getElementById('creator-code-form');
+      if (creatorForm) {
+        creatorForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const code = ((document.getElementById('creator-code-input') || {}).value || '').trim() || 'LUNAR';
+          showInfo('کد کریتور', 'کد ' + code + ' اعمال شد', 'حمایت از تولیدکننده محتوا برای خریدهای فعلی شما با موفقیت فعال گردید.');
+        });
+      }
+
+      document.querySelectorAll('.legal-trigger').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const type = link.getAttribute('data-legal');
+          if (type === 'privacy') {
+            showInfo('قوانین و حریم خصوصی', 'حریم خصوصی معین کلاینت', 'معین کلاینت داده‌های اکانت شما را با رمزنگاری استاندارد محافظت کرده و اطلاعات شخصی را با اشخاص ثالث به اشتراک نمی‌گذارد.');
+          } else {
+            showInfo('قوانین و حریم خصوصی', 'شرایط استفاده از خدمات', 'کازمتیک‌های خریداری‌شده به صورت دائمی به اکانت ماینکرفت انتخاب‌شده متصل می‌شوند.');
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-rubika-channel]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showInfo('شبکه‌های اجتماعی', 'چنل رسمی روبیکا معین کلاینت', 'برای دریافت آخرین آپدیت‌ها، آموزش‌ها و ایونت‌های فارسی به چنل روبیکا با آیدی @MoeinClient_IR بپیوندید.');
+        });
+      });
+
+      renderCart();
+    })();
+  </script>
+  <!-- Floating Support Widget -->
+  <a href="../lunar-client-support/LunarClientSupport.html" aria-label="پشتیبانی تیکتی و گزارش باگ" class="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-surface-glass/95 backdrop-blur-md border border-electric-purple/60 hover:border-subtle-cyan text-on-surface shadow-lg shadow-electric-purple/25 hover:shadow-subtle-cyan/30 transition-all group">
+    <span class="w-8 h-8 rounded-full bg-electric-purple text-on-electric-purple flex items-center justify-center group-hover:scale-105 transition-transform">
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">support_agent</span>
+    </span>
+    <span class="hidden sm:inline font-title text-label-lg">پشتیبانی و گزارش باگ</span>
+  </a>
+
+  <script>
+    (function () {
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (!("IntersectionObserver" in window)) return;
+
+      const targets = document.querySelectorAll("main section, main article, main .lc-glass, footer");
+      if (!targets.length) return;
+
+      targets.forEach(function (el, idx) {
+        el.classList.add("lc-reveal");
+        const stagger = (idx % 4) * 70;
+        el.style.setProperty("--lc-delay", stagger + "ms");
+      });
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("lc-in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.06, rootMargin: "0px 0px -30px 0px" });
+
+      // Mark already-visible elements immediately, animate on scroll for the rest
+      targets.forEach(function (el) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          el.classList.add("lc-in-view");
+        } else {
+          observer.observe(el);
+        }
+      });
+
+      // Enable motion class only after user interaction/scroll so static full-page captures stay 100% visible
+      function activateMotion() {
+        document.documentElement.classList.add("lc-motion-active");
+      }
+      window.addEventListener("scroll", activateMotion, { once: true, passive: true });
+      window.addEventListener("wheel", activateMotion, { once: true, passive: true });
+      window.addEventListener("touchstart", activateMotion, { once: true, passive: true });
+    })();
+  </script>
+
+
+</body></html>

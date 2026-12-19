@@ -1,0 +1,867 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معین کلاینت — مرکز دانلود و انتخاب نسخه</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cb4201787b86d065===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface-main': '#08090D',
+        'surface-secondary': '#11131A',
+        'surface-elevated': '#1A1B20',
+        'surface-glass': '#161923',
+        'on-surface': '#F1F0F6',
+        'on-surface-variant': '#ABAAB0',
+        'electric-purple': '#7C3AED',
+        'on-electric-purple': '#FFFFFF',
+        'electric-blue': '#3B82F6',
+        'on-electric-blue': '#08090D',
+        'subtle-cyan': '#06B6D4',
+        'on-subtle-cyan': '#08090D',
+        'primary': '#732EE4',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#3F008E',
+        'on-primary-container': '#EADDFF',
+        'secondary': '#2573E6',
+        'on-secondary': '#060606',
+        'tertiary': '#008399',
+        'on-tertiary': '#070707',
+        'outline': '#46464B',
+        'outline-variant': '#2F3035',
+        'success': '#22C55E',
+        'on-success': '#08090D',
+        'error': '#FF5449',
+        'on-error': '#08090D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Lalezar"', 'sans-serif'],
+        'headline': ['"Lalezar"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '82px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'hover-snap': '150ms',
+        'reveal-enter': '500ms',
+        'ambient-float': '6000ms',
+      },
+      transitionDelay: {
+        'hover-snap': '0ms',
+        'reveal-enter': '0ms',
+        'ambient-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'reveal-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'ambient-float': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --lc-bg-main: #08090D;
+      --lc-bg-secondary: #11131A;
+      --lc-bg-glass: rgba(22, 25, 35, 0.74);
+      --lc-purple: #7C3AED;
+      --lc-blue: #3B82F6;
+      --lc-cyan: #06B6D4;
+      --lc-border: rgba(255, 255, 255, 0.09);
+      --lc-glow-purple: rgba(124, 58, 237, 0.42);
+      --lc-glow-cyan: rgba(6, 182, 212, 0.32);
+    }
+
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] { display: none !important; }
+
+    body {
+      background-color: var(--lc-bg-main);
+      color: #F1F0F6;
+      overflow-x: hidden;
+    }
+
+    .font-mono-telemetry {
+      font-family: "Spline Sans Mono", monospace;
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .lc-glass {
+      background: var(--lc-bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--lc-border);
+    }
+
+    .lc-card-hover {
+      position: relative;
+      transition: transform 280ms cubic-bezier(0.2, 0, 0, 1),
+                  border-color 280ms cubic-bezier(0.2, 0, 0, 1),
+                  box-shadow 280ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .lc-card-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(124, 58, 237, 0.65);
+      box-shadow: 0 14px 36px -10px var(--lc-glow-purple), 0 0 18px -6px var(--lc-glow-cyan);
+    }
+
+    .lc-btn-glow {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 26px -4px rgba(124, 58, 237, 0.7), 0 4px 16px rgba(0, 0, 0, 0.45);
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+    }
+
+    .lc-btn-glow::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.22) 50%, transparent 75%);
+      transform: translateX(120%);
+      transition: transform 550ms cubic-bezier(0.2, 0, 0, 1);
+      pointer-events: none;
+    }
+
+    .lc-btn-glow:hover::after {
+      transform: translateX(-120%);
+    }
+
+    .lc-btn-glow:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 36px -2px rgba(124, 58, 237, 0.9), 0 0 22px -4px rgba(6, 182, 212, 0.55);
+    }
+
+    .lc-hero-aura {
+      background:
+        radial-gradient(ellipse 65% 50% at 50% 25%, rgba(124, 58, 237, 0.34), transparent 70%),
+        radial-gradient(ellipse 50% 45% at 75% 40%, rgba(59, 130, 246, 0.26), transparent 65%),
+        radial-gradient(ellipse 40% 35% at 25% 55%, rgba(6, 182, 212, 0.18), transparent 65%);
+      animation: auraPulse 8s ease-in-out infinite alternate;
+    }
+
+    @keyframes auraPulse {
+      0% { opacity: 0.8; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1.06); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lc-hero-aura { animation: none; }
+    }
+
+    /* Stylish Scroll Reveal & Micro-Animations */
+    .lc-reveal {
+      transition: opacity 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 650ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--lc-delay, 0ms);
+      will-change: opacity, transform;
+    }
+    html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+      opacity: 0;
+      transform: translateY(22px) scale(0.985);
+      filter: blur(3px);
+    }
+    html.lc-motion-active .lc-reveal.lc-in-view {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    .lc-glass {
+      transition: border-color 300ms ease, box-shadow 300ms ease, transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [role="dialog"]:not([hidden]) > div {
+      animation: lcModalPop 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    @keyframes lcModalPop {
+      from { opacity: 0; transform: translateY(14px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lc-reveal, html.lc-motion-active .lc-reveal:not(.lc-in-view) {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+        transition: none !important;
+      }
+      [role="dialog"]:not([hidden]) > div { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface-main text-on-surface font-body antialiased selection:bg-electric-purple selection:text-on-electric-purple">
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- Scroll Progress Neon Bar -->
+    <div id="scroll-progress" class="fixed top-0 right-0 h-0.5 bg-gradient-to-l from-electric-purple via-electric-blue to-subtle-cyan z-[60] transition-transform duration-hover-snap" style="width: 0%;"></div>
+
+    <!-- Shared Navigation Bar -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-hover-snap bg-surface-main/80 backdrop-blur-md border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Moein Client Logo -->
+        <a href="../lunar-client-home/LunarClientHome.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-subtle-cyan rounded">
+          <span class="w-9 h-9 rounded-md bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+            <svg class="w-5 h-5 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+              <circle cx="17.5" cy="6.5" r="1.4" class="text-subtle-cyan" fill="currentColor"></circle>
+            </svg>
+          </span>
+          <span class="font-display text-title-lg text-on-surface" data-design-text-token="title-lg">معین کلاینت</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../lunar-client-home/LunarClientHome.html#news" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">اخبار</a>
+          <a href="../lunar-client-home/LunarClientHome.html#features" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">ویژگی‌ها</a>
+          <a href="../lunar-client-home/LunarClientHome.html#support" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">پشتیبانی</a>
+          <a href="../lunar-client-store/LunarClientStore.html" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">فروشگاه</a>
+          <a href="../lunar-client-home/LunarClientHome.html#socials" class="font-title text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-hover-snap" data-design-text-token="label-lg">شبکه‌های اجتماعی</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-secondary border border-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+            <span class="font-mono-telemetry text-label-sm text-on-surface-variant" data-design-text-token="label-sm">218,500 آنلاین</span>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="#download-builder" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg lc-btn-glow hover:bg-primary">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">دانلود</span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-glass text-on-surface border border-outline-variant hover:border-electric-purple">
+            <span id="mobile-menu-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu-drawer" hidden class="lg:hidden bg-surface-secondary/95 backdrop-blur-lg border-b border-outline-variant px-gutter-lg py-gutter-lg">
+        <nav aria-label="منوی موبایل" class="flex flex-col gap-gutter-md">
+          <a href="../lunar-client-home/LunarClientHome.html#news" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">اخبار</a>
+          <a href="../lunar-client-home/LunarClientHome.html#features" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">ویژگی‌ها</a>
+          <a href="../lunar-client-home/LunarClientHome.html#support" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">پشتیبانی</a>
+          <a href="../lunar-client-store/LunarClientStore.html" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">فروشگاه</a>
+          <a href="../lunar-client-home/LunarClientHome.html#socials" class="mobile-nav-link font-title text-label-lg text-on-surface py-2 border-b border-outline-variant/40">شبکه‌های اجتماعی</a>
+          <a href="#download-builder" class="mobile-nav-link inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-electric-purple text-on-electric-purple font-title text-label-lg mt-2">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">download</span>
+            <span>دانلود کلاینت</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="download-builder" class="flex-1 pt-24 pb-20">
+      <!-- 1. Hero & Interactive Version/OS Builder -->
+      <section class="relative overflow-hidden py-10 lg:py-14">
+        <div class="absolute inset-0 lc-hero-aura pointer-events-none"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <!-- Title Header -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-10">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <span class="font-title text-label-sm text-subtle-cyan uppercase" data-design-text-token="label-sm">آخرین بیلد رسمی • LUNAR LAUNCHER v3.2.14</span>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                مرکز دانلود و انتخاب نسخه
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                سیستم‌عامل و نسخه ماینکرفت مورد نظر خود را انتخاب کنید تا نصاب اختصاصی معین کلاینت با جاوا و مادهای بهینه‌سازی آماده دانلود شود.
+              </p>
+            </div>
+
+            <div class="inline-flex items-center gap-3 px-4 py-2.5 rounded-lg lc-glass border border-subtle-cyan/40 self-start lg:self-auto">
+              <span class="material-symbols-outlined text-subtle-cyan" aria-hidden="true">verified_user</span>
+              <div class="flex flex-col">
+                <span class="font-title text-label-sm text-on-surface">فایل امضاشده و امن</span>
+                <span class="font-mono-telemetry text-label-sm text-subtle-cyan">JAVA 21 BUNDLED</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 3-Step Download Configurator -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Left/Right Selection Controls (8 cols) -->
+            <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+              <!-- Step 1: OS Selection -->
+              <div class="rounded-xl lc-glass p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <h2 class="font-display text-headline-md text-on-surface">۱. انتخاب سیستم‌عامل</h2>
+                  <span class="font-mono-telemetry text-label-sm text-subtle-cyan">STEP 01</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                  <button type="button" data-os-btn="windows" data-os-label="ویندوز (Windows 10/11)" data-os-file="MoeinClient-v3.2.14-win64.exe" data-os-size="142 MB" class="os-select-btn text-right p-4 rounded-lg bg-electric-purple/20 border-2 border-electric-purple flex flex-col gap-2 transition-colors">
+                    <div class="flex items-center justify-between w-full">
+                      <span class="material-symbols-outlined text-2xl text-on-surface" aria-hidden="true">desktop_windows</span>
+                      <span class="font-mono-telemetry text-label-sm text-subtle-cyan">x64</span>
+                    </div>
+                    <span class="font-title text-title-md text-on-surface">ویندوز</span>
+                    <span class="font-body text-label-sm text-on-surface-variant">Windows 10 و 11</span>
+                  </button>
+
+                  <button type="button" data-os-btn="macos" data-os-label="مک‌اواس (macOS Universal)" data-os-file="MoeinClient-v3.2.14-universal.dmg" data-os-size="158 MB" class="os-select-btn text-right p-4 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col gap-2 transition-colors">
+                    <div class="flex items-center justify-between w-full">
+                      <span class="material-symbols-outlined text-2xl text-on-surface" aria-hidden="true">laptop_mac</span>
+                      <span class="font-mono-telemetry text-label-sm text-on-surface-variant">M1–M4</span>
+                    </div>
+                    <span class="font-title text-title-md text-on-surface">مک‌اواس</span>
+                    <span class="font-body text-label-sm text-on-surface-variant">Apple Silicon و Intel</span>
+                  </button>
+
+                  <button type="button" data-os-btn="linux" data-os-label="لینوکس (Linux AppImage)" data-os-file="MoeinClient-v3.2.14-x86_64.AppImage" data-os-size="149 MB" class="os-select-btn text-right p-4 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col gap-2 transition-colors">
+                    <div class="flex items-center justify-between w-full">
+                      <span class="material-symbols-outlined text-2xl text-on-surface" aria-hidden="true">terminal</span>
+                      <span class="font-mono-telemetry text-label-sm text-on-surface-variant">AppImage</span>
+                    </div>
+                    <span class="font-title text-title-md text-on-surface">لینوکس</span>
+                    <span class="font-body text-label-sm text-on-surface-variant">Ubuntu / Arch / SteamOS</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 2: Minecraft Version Selection -->
+              <div class="rounded-xl lc-glass p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <h2 class="font-display text-headline-md text-on-surface">۲. انتخاب نسخه ماینکرفت</h2>
+                  <span class="font-mono-telemetry text-label-sm text-subtle-cyan">STEP 02</span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                  <button type="button" data-ver-btn="1.21.4" data-ver-note="جدیدترین نسخه • پشتیبانی کامل شیدر Iris و Fabric" class="ver-select-btn p-3.5 rounded-lg bg-electric-purple/20 border-2 border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.21.4</span>
+                    <span class="font-title text-label-sm text-subtle-cyan">جدیدترین</span>
+                  </button>
+
+                  <button type="button" data-ver-btn="1.21.1" data-ver-note="نسخه پایدار • مناسب سرورهای SMP و Realm" class="ver-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.21.1</span>
+                    <span class="font-title text-label-sm text-on-surface-variant">پایدار</span>
+                  </button>
+
+                  <button type="button" data-ver-btn="1.20.4" data-ver-note="نسخه محبوب سرورهای سروایول و شیدرهای سنگین" class="ver-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.20.4</span>
+                    <span class="font-title text-label-sm text-on-surface-variant">سرورهای مدرن</span>
+                  </button>
+
+                  <button type="button" data-ver-btn="1.19.4" data-ver-note="بهینه برای مادهای ساخت‌وساز و رندر سریع" class="ver-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.19.4</span>
+                    <span class="font-title text-label-sm text-on-surface-variant">بهینه</span>
+                  </button>
+
+                  <button type="button" data-ver-btn="1.16.5" data-ver-note="نسخه کلاسیک Nether Update با حداکثر فریم‌ریت" class="ver-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.16.5</span>
+                    <span class="font-title text-label-sm text-on-surface-variant">اسپیدران</span>
+                  </button>
+
+                  <button type="button" data-ver-btn="1.12.2" data-ver-note="مناسب تورنمنت‌ها و مپ‌های ماجراجویی قدیمی" class="ver-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.12.2</span>
+                    <span class="font-title text-label-sm text-on-surface-variant">تورنمنت</span>
+                  </button>
+
+                  <button type="button" data-ver-btn="1.8.9" data-ver-note="بهترین نسخه برای Bedwars، Skywars و دوئل‌های PvP" class="ver-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.8.9</span>
+                    <span class="font-title text-label-sm text-on-primary-container">محبوب PvP</span>
+                  </button>
+
+                  <button type="button" data-ver-btn="1.7.10" data-ver-note="نسخه نوستالژی PvP با حداقل تاخیر ورودی" class="ver-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple flex flex-col items-start gap-1 transition-colors">
+                    <span class="font-mono-telemetry text-title-md text-on-surface font-bold">1.7.10</span>
+                    <span class="font-title text-label-sm text-on-surface-variant">کلاسیک</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 3: Mod Engine -->
+              <div class="rounded-xl lc-glass p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <h2 class="font-display text-headline-md text-on-surface">۳. انتخاب موتور بهینه‌ساز</h2>
+                  <span class="font-mono-telemetry text-label-sm text-subtle-cyan">STEP 03</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <button type="button" data-engine-btn="Moein + Fabric (Iris)" class="engine-select-btn p-3.5 rounded-lg bg-electric-purple/20 border-2 border-electric-purple text-right transition-colors">
+                    <div class="font-title text-title-md text-on-surface">Moein + Fabric</div>
+                    <div class="font-body text-label-sm text-subtle-cyan mt-0.5">پیشنهادی • شیدر Iris</div>
+                  </button>
+                  <button type="button" data-engine-btn="Moein + OptiFine" class="engine-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple text-right transition-colors">
+                    <div class="font-title text-title-md text-on-surface">Moein + OptiFine</div>
+                    <div class="font-body text-label-sm text-on-surface-variant mt-0.5">سازگار با ریسورس‌پک‌ها</div>
+                  </button>
+                  <button type="button" data-engine-btn="پک سبک PvP" class="engine-select-btn p-3.5 rounded-lg bg-surface-secondary border border-outline-variant hover:border-electric-purple text-right transition-colors">
+                    <div class="font-title text-title-md text-on-surface">پک سبک PvP</div>
+                    <div class="font-body text-label-sm text-on-surface-variant mt-0.5">حداکثر FPS بدون شیدر</div>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Summary & Download Action Card (4 cols) -->
+            <aside class="lg:col-span-4 rounded-xl lc-glass border border-electric-purple/50 p-gutter-xl flex flex-col gap-gutter-lg sticky top-24 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-outline-variant/60 pb-4">
+                <div>
+                  <span class="font-title text-label-sm text-subtle-cyan">بسته آماده دانلود</span>
+                  <h2 class="font-display text-headline-md text-on-surface mt-0.5">خلاصه انتخاب شما</h2>
+                </div>
+                <span class="w-11 h-11 rounded-lg bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center text-on-primary-container">
+                  <span class="material-symbols-outlined text-2xl" aria-hidden="true">rocket_launch</span>
+                </span>
+              </div>
+
+              <div class="flex flex-col gap-3 text-body-md">
+                <div class="flex items-center justify-between py-2 border-b border-outline-variant/40">
+                  <span class="text-on-surface-variant">سیستم‌عامل:</span>
+                  <span id="summary-os" class="font-title text-on-surface">ویندوز (Windows 10/11)</span>
+                </div>
+                <div class="flex items-center justify-between py-2 border-b border-outline-variant/40">
+                  <span class="text-on-surface-variant">نسخه ماینکرفت:</span>
+                  <span id="summary-ver" class="font-mono-telemetry text-subtle-cyan font-bold">1.21.4</span>
+                </div>
+                <div class="flex items-center justify-between py-2 border-b border-outline-variant/40">
+                  <span class="text-on-surface-variant">موتور گرافیکی:</span>
+                  <span id="summary-engine" class="font-title text-on-surface">Moein + Fabric (Iris)</span>
+                </div>
+                <div class="flex items-center justify-between py-2 border-b border-outline-variant/40">
+                  <span class="text-on-surface-variant">حجم فایل نصاب:</span>
+                  <span id="summary-size" class="font-mono-telemetry text-on-surface">142 MB</span>
+                </div>
+              </div>
+
+              <div class="rounded-lg bg-surface-secondary/90 border border-outline-variant/60 p-3">
+                <div class="font-title text-label-sm text-on-surface-variant mb-1">نام فایل خروجی:</div>
+                <div id="summary-filename" class="font-mono-telemetry text-label-sm text-on-primary-container break-all">MoeinClient-v3.2.14-win64.exe</div>
+                <p id="summary-note" class="font-body text-label-sm text-subtle-cyan mt-2">جدیدترین نسخه • پشتیبانی کامل شیدر Iris و Fabric</p>
+              </div>
+
+              <button id="start-download-btn" type="button" class="w-full py-3.5 rounded-md bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg lc-btn-glow flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">download</span>
+                <span>دانلود مستقیم نسخه انتخابی</span>
+              </button>
+
+              <p class="font-body text-label-sm text-on-surface-variant text-center">
+                پس از نصب، می‌توانید تمام نسخه‌های دیگر را از داخل لانچر با یک کلیک تغییر دهید.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Recent Changelogs -->
+      <section class="py-12 bg-surface-secondary/60 border-y border-outline-variant/50">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+          <div class="flex flex-col gap-2 mb-gutter-xl">
+            <span class="font-title text-label-sm text-subtle-cyan uppercase">تغییرات و بهبودها</span>
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface">آخرین آپدیت‌های لانچر</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <article class="rounded-lg lc-glass lc-card-hover p-gutter-xl flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-telemetry text-title-md text-subtle-cyan">v3.2.14</span>
+                <span class="px-2.5 py-0.5 rounded bg-electric-purple/20 border border-electric-purple/40 font-title text-label-sm text-on-primary-container">جدید</span>
+              </div>
+              <h3 class="font-display text-title-lg text-on-surface">پشتیبانی کامل از 1.21.4</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">بهبود ۴۰ درصدی سرعت بارگذاری چانک‌ها در نسخه جدید، پشتیبانی از موتور شیدر Iris و رفع باگ نورپردازی شب.</p>
+            </article>
+
+            <article class="rounded-lg lc-glass lc-card-hover p-gutter-xl flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-telemetry text-title-md text-on-surface">v3.2.10</span>
+                <span class="font-mono-telemetry text-label-sm text-on-surface-variant">۱۴۰۵/۰۹/۱۲</span>
+              </div>
+              <h3 class="font-display text-title-lg text-on-surface">استودیو نشانگر ۲.۰</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">امکان طراحی Crosshair پیکسلی، همگام‌سازی خودکار پروفایل‌های HUD روی فضای ابری و افزودن کلید میانبر سریع.</p>
+            </article>
+
+            <article class="rounded-lg lc-glass lc-card-hover p-gutter-xl flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-telemetry text-title-md text-on-surface">v3.1.9</span>
+                <span class="font-mono-telemetry text-label-sm text-on-surface-variant">۱۴۰۵/۰۸/۲۵</span>
+              </div>
+              <h3 class="font-display text-title-lg text-on-surface">بهینه‌سازی مصرف رم</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">کاهش مصرف حافظه در اجرای طولانی‌مدت مادپک‌ها و بهبود پایداری فریم‌ریت در سرورهای شلوغ Bedwars.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. System Requirements & Install Steps -->
+      <section class="py-14">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+          <!-- System Requirements -->
+          <div class="rounded-xl lc-glass p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-display text-headline-md text-on-surface">حداقل سیستم مورد نیاز</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-2">
+              <div class="p-4 rounded-lg bg-surface-secondary/80 border border-outline-variant/60">
+                <span class="font-title text-label-sm text-subtle-cyan">حداقل مشخصات</span>
+                <ul class="mt-2 flex flex-col gap-2 font-body text-body-md text-on-surface-variant">
+                  <li>پردازنده: Intel Core i3 / Ryzen 3</li>
+                  <li>حافظه رم: ۴ گیگابایت RAM</li>
+                  <li>فضای خالی: ۱ گیگابایت SSD/HDD</li>
+                </ul>
+              </div>
+              <div class="p-4 rounded-lg bg-surface-secondary/80 border border-electric-purple/40">
+                <span class="font-title text-label-sm text-on-primary-container">مشخصات پیشنهادی</span>
+                <ul class="mt-2 flex flex-col gap-2 font-body text-body-md text-on-surface">
+                  <li>پردازنده: Intel Core i5 / Ryzen 5</li>
+                  <li>حافظه رم: ۸ گیگابایت RAM</li>
+                  <li>کارت گرافیک: GTX 1050 یا بالاتر</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Step Install Guide -->
+          <div class="rounded-xl lc-glass p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-display text-headline-md text-on-surface">راهنمای نصب سریع</h2>
+            <div class="flex flex-col gap-3 pt-2">
+              <div class="flex items-start gap-3 p-3 rounded-lg bg-surface-secondary/70">
+                <span class="w-8 h-8 rounded-full bg-electric-purple text-on-electric-purple font-mono-telemetry text-label-lg flex items-center justify-center shrink-0">1</span>
+                <div>
+                  <div class="font-title text-title-md text-on-surface">اجرای فایل نصاب</div>
+                  <p class="font-body text-body-md text-on-surface-variant">فایل دانلودشده را اجرا کنید؛ جاوا و پیش‌نیازها به‌صورت خودکار نصب می‌شوند.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-3 rounded-lg bg-surface-secondary/70">
+                <span class="w-8 h-8 rounded-full bg-electric-blue text-on-electric-blue font-mono-telemetry text-label-lg flex items-center justify-center shrink-0">2</span>
+                <div>
+                  <div class="font-title text-title-md text-on-surface">ورود با اکانت ماینکرفت</div>
+                  <p class="font-body text-body-md text-on-surface-variant">اکانت Microsoft خود را متصل کرده و نسخه مورد نظر را روی Launch کلیک کنید.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="support" class="bg-surface-secondary border-t border-outline-variant/60 pt-section-sm pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-section-sm border-b border-outline-variant/50">
+          <!-- Brand -->
+          <div class="flex flex-col gap-gutter-sm">
+            <a href="../lunar-client-home/LunarClientHome.html" class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded bg-electric-purple/20 border border-electric-purple/50 flex items-center justify-center">
+                <svg class="w-4 h-4 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.2L13.8 4.4L12 6.6L10.2 4.4L12 2.2Z"></path><path d="M3.5 19.5V5.5H7.7L12 11.8L16.3 5.5H20.5V19.5H16.8V11.2L12.9 16.8H11.1L7.2 11.2V19.5H3.5Z"></path>
+                </svg>
+              </span>
+              <span class="font-display text-title-lg text-on-surface">معین کلاینت</span>
+            </a>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              فریم‌ریت دوچندان، +۶۵ ماد داخلی، پشتیبانی از تمام سیستم‌عامل‌ها و کاملاً رایگان.
+            </p>
+          </div>
+
+          <!-- Navigation -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">دسترسی سریع</h3>
+            <a href="../lunar-client-home/LunarClientHome.html#news" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">اخبار</a>
+            <a href="../lunar-client-home/LunarClientHome.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">ویژگی‌ها</a>
+            <a href="../lunar-client-store/LunarClientStore.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">فروشگاه</a>
+            <a href="#download-builder" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">دانلود</a>
+          </div>
+
+          <!-- Support -->
+          <div class="flex flex-col gap-2">
+            <h3 class="font-title text-label-sm text-on-surface uppercase mb-1">پشتیبانی و قوانین</h3>
+            <a href="#download-builder" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">مرکز راهنما و سوالات متداول</a>
+            <a href="../lunar-client-home/LunarClientHome.html#features" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">وضعیت سرورها</a>
+            <a href="#legal-privacy" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="privacy">حریم خصوصی</a>
+            <a href="#legal-terms" class="legal-trigger font-body text-body-md text-on-surface-variant hover:text-on-surface" data-legal="terms">شرایط استفاده</a>
+          </div>
+
+          <!-- Socials -->
+          <div id="socials" class="flex flex-col gap-3">
+            <h3 class="font-title text-label-sm text-on-surface uppercase">شبکه‌های اجتماعی</h3>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="دیسکورد" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">forum</span>
+              </a>
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="یوتیوب" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">smart_display</span>
+              </a>
+              <a href="../lunar-client-home/LunarClientHome.html#socials" aria-label="توییتر" class="w-10 h-10 rounded bg-surface-glass border border-outline-variant hover:border-electric-purple flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">alternate_email</span>
+              </a>
+              <button type="button" data-rubika-channel aria-label="چنل روبیکا" class="inline-flex items-center gap-2 px-3.5 h-10 rounded bg-surface-glass border border-subtle-cyan/40 hover:border-subtle-cyan text-subtle-cyan hover:text-on-surface font-title text-label-sm transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">campaign</span>
+                <span>چنل روبیکا</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-wrap items-center justify-between gap-gutter-md font-title text-label-sm text-on-surface-variant">
+          <span>© ۲۰۲۶ Moonsworth, LLC — تمامی حقوق محفوظ است.</span>
+          <span>این پروژه وابسته به Mojang یا Microsoft نیست.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Info Feedback Modal -->
+  <div id="info-modal" hidden role="dialog" aria-modal="true" aria-labelledby="info-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-lg bg-surface-main/80 backdrop-blur-md">
+    <div class="w-full max-w-md rounded-lg lc-glass border border-electric-purple/50 p-gutter-xl flex flex-col gap-gutter-md shadow-2xl">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <span id="info-modal-tag" class="font-title text-label-sm text-subtle-cyan uppercase">معین کلاینت</span>
+          <h3 id="info-modal-title" class="font-display text-headline-md text-on-surface mt-1">آماده دانلود</h3>
+        </div>
+        <button id="info-modal-close" type="button" aria-label="بستن" class="w-9 h-9 rounded bg-surface-secondary border border-outline-variant flex items-center justify-center text-on-surface hover:border-electric-purple">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="info-modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="flex justify-end pt-2">
+        <button id="info-modal-confirm" type="button" class="px-5 py-2.5 rounded bg-electric-purple hover:bg-primary text-on-electric-purple font-title text-label-lg">متوجه شدم</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menuDrawer = document.getElementById('mobile-menu-drawer');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuBtn && menuDrawer) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !menuDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            menuDrawer.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (menuIcon) menuIcon.textContent = 'menu';
+          } else {
+            menuDrawer.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            if (menuIcon) menuIcon.textContent = 'close';
+          }
+        });
+      }
+
+      // 2. Scroll Progress Bar
+      const scrollProgress = document.getElementById('scroll-progress');
+      window.addEventListener('scroll', function () {
+        if (!scrollProgress) return;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.round((window.scrollY / docHeight) * 100)) : 0;
+        scrollProgress.style.width = pct + '%';
+      }, { passive: true });
+
+      // 3. Interactive Download Configurator State
+      const state = {
+        osLabel: 'ویندوز (Windows 10/11)',
+        osFile: 'MoeinClient-v3.2.14-win64.exe',
+        osSize: '142 MB',
+        ver: '1.21.4',
+        verNote: 'جدیدترین نسخه • پشتیبانی کامل شیدر Iris و Fabric',
+        engine: 'Moein + Fabric (Iris)'
+      };
+
+      function syncSummary() {
+        const elOs = document.getElementById('summary-os');
+        const elVer = document.getElementById('summary-ver');
+        const elEng = document.getElementById('summary-engine');
+        const elSize = document.getElementById('summary-size');
+        const elFile = document.getElementById('summary-filename');
+        const elNote = document.getElementById('summary-note');
+        if (elOs) elOs.textContent = state.osLabel;
+        if (elVer) elVer.textContent = state.ver;
+        if (elEng) elEng.textContent = state.engine;
+        if (elSize) elSize.textContent = state.osSize;
+        if (elFile) elFile.textContent = state.osFile;
+        if (elNote) elNote.textContent = state.verNote;
+      }
+
+      function activateGroup(selector, clicked) {
+        document.querySelectorAll(selector).forEach(function (btn) {
+          btn.classList.remove('bg-electric-purple/20', 'border-2', 'border-electric-purple');
+          btn.classList.add('bg-surface-secondary', 'border', 'border-outline-variant');
+        });
+        clicked.classList.remove('bg-surface-secondary', 'border', 'border-outline-variant');
+        clicked.classList.add('bg-electric-purple/20', 'border-2', 'border-electric-purple');
+      }
+
+      document.querySelectorAll('.os-select-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activateGroup('.os-select-btn', btn);
+          state.osLabel = btn.getAttribute('data-os-label') || state.osLabel;
+          state.osFile = btn.getAttribute('data-os-file') || state.osFile;
+          state.osSize = btn.getAttribute('data-os-size') || state.osSize;
+          syncSummary();
+        });
+      });
+
+      document.querySelectorAll('.ver-select-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activateGroup('.ver-select-btn', btn);
+          state.ver = btn.getAttribute('data-ver-btn') || state.ver;
+          state.verNote = btn.getAttribute('data-ver-note') || state.verNote;
+          syncSummary();
+        });
+      });
+
+      document.querySelectorAll('.engine-select-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activateGroup('.engine-select-btn', btn);
+          state.engine = btn.getAttribute('data-engine-btn') || state.engine;
+          syncSummary();
+        });
+      });
+
+      // 4. Info Modal (Download Trigger, Rubika, Legal)
+      const infoModal = document.getElementById('info-modal');
+      const infoTag = document.getElementById('info-modal-tag');
+      const infoTitle = document.getElementById('info-modal-title');
+      const infoBody = document.getElementById('info-modal-body');
+      const infoClose = document.getElementById('info-modal-close');
+      const infoConfirm = document.getElementById('info-modal-confirm');
+
+      function showInfo(tag, title, body) {
+        if (!infoModal) return;
+        infoTag.textContent = tag;
+        infoTitle.textContent = title;
+        infoBody.textContent = body;
+        infoModal.removeAttribute('hidden');
+      }
+
+      if (infoClose && infoModal) infoClose.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+      if (infoConfirm && infoModal) infoConfirm.addEventListener('click', function () { infoModal.setAttribute('hidden', ''); });
+
+      const dlBtn = document.getElementById('start-download-btn');
+      if (dlBtn) {
+        dlBtn.addEventListener('click', function () {
+          showInfo(
+            'فایل نصاب آماده است',
+            'دریافت ' + state.osFile,
+            'بسته نصب معین کلاینت برای ' + state.osLabel + ' با پروفایل پیش‌فرض ماینکرفت ' + state.ver + ' (' + state.engine + ') و حجم ' + state.osSize + ' آماده دریافت است.'
+          );
+        });
+      }
+
+      document.querySelectorAll('[data-rubika-channel]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showInfo('شبکه‌های اجتماعی', 'چنل رسمی روبیکا معین کلاینت', 'برای دریافت آخرین آپدیت‌ها، آموزش‌ها و ایونت‌های فارسی به چنل روبیکا با آیدی @MoeinClient_IR بپیوندید.');
+        });
+      });
+
+      document.querySelectorAll('.legal-trigger').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const type = link.getAttribute('data-legal');
+          if (type === 'privacy') {
+            showInfo('قوانین و حریم خصوصی', 'حریم خصوصی معین کلاینت', 'معین کلاینت داده‌های اکانت شما را با رمزنگاری استاندارد محافظت کرده و اطلاعات شخصی را با اشخاص ثالث به اشتراک نمی‌گذارد.');
+          } else {
+            showInfo('قوانین و حریم خصوصی', 'شرایط استفاده از خدمات', 'معین کلاینت به‌صورت رایگان برای دارندگان نسخه اصلی Minecraft: Java Edition ارائه می‌شود و وابسته به Mojang یا Microsoft نیست.');
+          }
+        });
+      });
+
+      syncSummary();
+    })();
+  </script>
+  <!-- Floating Support Widget -->
+  <a href="../lunar-client-support/LunarClientSupport.html" aria-label="پشتیبانی تیکتی و گزارش باگ" class="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-surface-glass/95 backdrop-blur-md border border-electric-purple/60 hover:border-subtle-cyan text-on-surface shadow-lg shadow-electric-purple/25 hover:shadow-subtle-cyan/30 transition-all group">
+    <span class="w-8 h-8 rounded-full bg-electric-purple text-on-electric-purple flex items-center justify-center group-hover:scale-105 transition-transform">
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">support_agent</span>
+    </span>
+    <span class="hidden sm:inline font-title text-label-lg">پشتیبانی و گزارش باگ</span>
+  </a>
+
+  <script>
+    (function () {
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (!("IntersectionObserver" in window)) return;
+
+      const targets = document.querySelectorAll("main section, main article, main .lc-glass, footer");
+      if (!targets.length) return;
+
+      targets.forEach(function (el, idx) {
+        el.classList.add("lc-reveal");
+        const stagger = (idx % 4) * 70;
+        el.style.setProperty("--lc-delay", stagger + "ms");
+      });
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("lc-in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.06, rootMargin: "0px 0px -30px 0px" });
+
+      // Mark already-visible elements immediately, animate on scroll for the rest
+      targets.forEach(function (el) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          el.classList.add("lc-in-view");
+        } else {
+          observer.observe(el);
+        }
+      });
+
+      // Enable motion class only after user interaction/scroll so static full-page captures stay 100% visible
+      function activateMotion() {
+        document.documentElement.classList.add("lc-motion-active");
+      }
+      window.addEventListener("scroll", activateMotion, { once: true, passive: true });
+      window.addEventListener("wheel", activateMotion, { once: true, passive: true });
+      window.addEventListener("touchstart", activateMotion, { once: true, passive: true });
+    })();
+  </script>
+
+
+</body></html>
